@@ -16983,35 +16983,6 @@
     },
     {
         "year": "2026",
-        "date": "11/28",
-        "month": 11,
-        "day": 28,
-        "day_of_week": "토",
-        "event_name": "목욕런 2026",
-        "tags": [
-            "10km",
-            "5km"
-        ],
-        "location": "월드컵공원 평화의 광장",
-        "organizer": [
-            "사우나 민족"
-        ],
-        "phone": "070-4571-8805",
-        "event_id": "41685",
-        "homepage": "http://mokyokrun.shop",
-        "email": "26mile.business@gmail.com",
-        "representative": "이상돈",
-        "start_time": "7:30",
-        "region": "서울",
-        "venue_detail": "월드컵공원 평화의 광장",
-        "registration_period": "2026년8월10일~2026년8월30일",
-        "description": "행사명목욕런 2026행사일2026. 11. 28(토) 오전 8시 00분신청기간1차 신청 기간: 2026.8.10(월) ~ 2026.8.16(일)2차 신청 기간: 2026.8.24(월) ~ 2026.8.30(일)행사장소상암 월드컵공원(평화광장 집결)코스10km(10킬로미터), 5km(5킬로미터)참가비50,000원(5km), 60,000원(10km)참가자 지급품콜드플런지, 피니시팩(기념품), 기록칩, 메달, 음료, 간식 등* 지급품 목록은 변경될 수 있습니다.",
-        "latitude": 37.5546896,
-        "longitude": 126.9080164,
-        "map_address": "서울특별시 마포구 월드컵로15길 53"
-    },
-    {
-        "year": "2026",
         "date": "11/29",
         "month": 11,
         "day": 29,
@@ -18246,6 +18217,35 @@
     },
     {
         "year": "2027",
+        "date": "1/24",
+        "month": 1,
+        "day": 24,
+        "day_of_week": "일",
+        "event_name": "스노우 트레일 런 태백 2027",
+        "tags": [
+            "17k",
+            "30k"
+        ],
+        "location": "태백 고원체육관",
+        "organizer": [
+            "태백철인3종협회"
+        ],
+        "phone": "010-5605-9059",
+        "event_id": "41996",
+        "homepage": "http://snowtrail.kr",
+        "email": "drgondre@hanmail.net",
+        "representative": "장재훈",
+        "start_time": "08:00",
+        "region": "강원",
+        "venue_detail": "태백 고원체육관",
+        "registration_period": "2026년11월25일~2026년12월31일",
+        "description": "스노우트레일런 태백 2027눈 덮인 태백의 운탄고도길을 달리다태백의 겨울을 가장 아름답게 만날 수 있는 길, 운탄고도길.스노우트레일런 태백 2027은 새하얀 눈으로 덮인 운탄고도길을 따라 달리며, 겨울 산이 선사하는 특별한 풍경과 트레일 러닝의 즐거움을 함께 나누는 축제입니다",
+        "latitude": 37.1339479,
+        "longitude": 129.0059293,
+        "map_address": "강원특별자치도 태백시 태백로 1485"
+    },
+    {
+        "year": "2027",
         "date": "1/30",
         "month": 1,
         "day": 30,
@@ -18881,6 +18881,35 @@
         "month": 3,
         "day": 14,
         "day_of_week": "일",
+        "event_name": "제15회 산불예방 남산 우정마라톤",
+        "tags": [
+            "15km",
+            "8km"
+        ],
+        "location": "장충단공원 (장충단 야구장 앞",
+        "organizer": [
+            "(사)한국산악마라톤연맹"
+        ],
+        "phone": "02-424-2195",
+        "event_id": "42002",
+        "homepage": "http://koreatrail.net",
+        "email": "scthetroy@naver.com",
+        "representative": "최원희",
+        "start_time": "9:00",
+        "region": "서울",
+        "venue_detail": "장충단공원 (장충단 야구장 앞",
+        "registration_period": "2026년11월29일~2027년2월14일",
+        "description": "제15회 산불예방 남산 우정마라톤대회봄의 문턱, 서울 도심 한가운데 남산 숲길을 달리며 산불 예방의 의미를 함께 나누는 대회입니다. (사)한국산악마라톤연맹이 주최하는 「남산 우정마라톤」은 올해로 15회째를 맞았습니다. 기록 경쟁보다 함께 달리는 우정과 건강한 숲을 지키는 마음을 더 소중히 여기는 대회입니다.장충단공원에서 출발해 남산 순환로의 숲길을 따라 달립니다. 도심을 내려다보는 남산의 풍경과 초봄의 숲 내음을 한 번에 즐길 수 있습니다. 달리기와 걷기 종목이 함께 열려 러너는 물론 가족, 친구, 동호회 누구나 자신의 속도로 참여할 수 있습니다.구분\t내용일시\t2027년 3월 14일(일) 오전 9시 출발장소\t장충단공원 (장충단 야구장 앞 집결)주최·주관\t(사)한국산악마라톤연맹 · 한국트레일러너연맹종목\t달리기 16km / 8km, 걷기 16km / 8km제한시간\t달리기 2시간, 걷기 3시간코스\t남산 순환 숲길 (8km 1회전, 16km 2회전)참가대상\t신체 건강한 남녀 누구나",
+        "latitude": 37.5583608,
+        "longitude": 127.0039514,
+        "map_address": "서울특별시 중구 동호로 257-10"
+    },
+    {
+        "year": "2027",
+        "date": "3/14",
+        "month": 3,
+        "day": 14,
+        "day_of_week": "일",
         "event_name": "2027 부산다대포마라톤",
         "tags": [
             "하프",
@@ -19083,6 +19112,35 @@
     },
     {
         "year": "2027",
+        "date": "4/3",
+        "month": 4,
+        "day": 3,
+        "day_of_week": "토",
+        "event_name": "장수트레일레이스 Spring 노스페이스",
+        "tags": [
+            "JTR 70",
+            "JTR 38P"
+        ],
+        "location": "장수종합경기장",
+        "organizer": [
+            "주식회사 락앤런"
+        ],
+        "phone": "063-353-2025",
+        "event_id": "41997",
+        "homepage": "http://rocknrun.kr",
+        "email": "info@rocknrun.kr",
+        "representative": "김영록",
+        "start_time": "07:00",
+        "region": "전북",
+        "venue_detail": "장수종합경기장",
+        "registration_period": "2026년12월2일~2027년2월31일",
+        "description": "2027 제9회 장수트레일레이스 Spring with 노스페이스",
+        "latitude": 35.6402366,
+        "longitude": 127.5198191,
+        "map_address": "전북특별자치도 장수군 장수읍 한누리로 378"
+    },
+    {
+        "year": "2027",
         "date": "4/4",
         "month": 4,
         "day": 4,
@@ -19150,35 +19208,6 @@
         "month": 4,
         "day": 11,
         "day_of_week": "일",
-        "event_name": "제6회 산악울트라 UTMB,ITRA",
-        "tags": [
-            "90km",
-            "38km"
-        ],
-        "location": "수서역7번출구",
-        "organizer": [
-            "(사)한국산악마라톤연맹"
-        ],
-        "phone": "02-424-2195",
-        "event_id": "41930",
-        "homepage": "http://koreatrail.net",
-        "email": "komori1127@naver.com",
-        "representative": "최원희",
-        "start_time": "09:00",
-        "region": "서울",
-        "venue_detail": "수서역7번출구",
-        "registration_period": "2026년10월15일~2026년12월15일",
-        "description": "자연 그대로 산과 들을 거침없이 달리며 산불예방을 합니다.대통령 표창 기념으로 하며 청계산과 형제봉 검단산만 고도가 좀 있고 거의 야산입니다.",
-        "latitude": 37.4854187,
-        "longitude": 127.1045603,
-        "map_address": "서울 강남구 밤고개로 99"
-    },
-    {
-        "year": "2027",
-        "date": "4/11",
-        "month": 4,
-        "day": 11,
-        "day_of_week": "일",
         "event_name": "2027 인천k-마라톤",
         "tags": [
             "풀",
@@ -19202,6 +19231,32 @@
         "latitude": 37.5476153,
         "longitude": 126.6666172,
         "map_address": "인천광역시 서해구 봉수대로 806"
+    },
+    {
+        "year": "2027",
+        "date": "4/18",
+        "month": 4,
+        "day": 18,
+        "day_of_week": "일",
+        "event_name": "제6회 산악울트라 UTMB,ITRA",
+        "tags": [
+            "90km",
+            "38km"
+        ],
+        "location": "수서역7번출구",
+        "organizer": [
+            "(사)한국산악마라톤연맹"
+        ],
+        "phone": "02-424-2195",
+        "event_id": "41930",
+        "homepage": "http://koreatrail.net",
+        "email": "komori1127@naver.com",
+        "representative": "최원희",
+        "start_time": "09:00",
+        "region": "서울",
+        "venue_detail": "수서역7번출구",
+        "registration_period": "2026년10월15일~2027년3월31일",
+        "description": "자연 그대로 산과 들을 거침없이 달리며 산불예방을 합니다.대통령 표창 기념으로 하며 청계산과 형제봉 검단산만 고도가 좀 있고 거의 야산입니다."
     },
     {
         "year": "2027",
@@ -19416,6 +19471,124 @@
         "latitude": 37.5318647,
         "longitude": 126.9232253,
         "map_address": "서울특별시 영등포구 여의서로 62"
+    },
+    {
+        "year": "2027",
+        "date": "7/18",
+        "month": 7,
+        "day": 18,
+        "day_of_week": "일",
+        "event_name": "2027 쿨밸리트레일레이스",
+        "tags": [
+            "18km"
+        ],
+        "location": "장수종합경기장",
+        "organizer": [
+            "주식회사 락앤런"
+        ],
+        "phone": "063-353-2025",
+        "event_id": "42000",
+        "homepage": "http://rocknrun.kr",
+        "email": "info@rocknrun.kr",
+        "representative": "김영록",
+        "start_time": "08:00",
+        "region": "전북",
+        "venue_detail": "장수종합경기장",
+        "registration_period": "2027년3월1일~2027년5월31일",
+        "description": "2027 쿨밸리트레일레이스입니다.",
+        "latitude": 35.6402366,
+        "longitude": 127.5198191,
+        "map_address": "전북특별자치도 장수군 장수읍 한누리로 378"
+    },
+    {
+        "year": "2027",
+        "date": "8/14",
+        "month": 8,
+        "day": 14,
+        "day_of_week": "토",
+        "event_name": "2027 장수 나이트 트레일",
+        "tags": [
+            "38K",
+            "14K"
+        ],
+        "location": "장수종합경기장",
+        "organizer": [
+            "락앤런"
+        ],
+        "phone": "063-353-2025",
+        "event_id": "42001",
+        "homepage": "http://rocknrun.kr",
+        "email": "info@rocknrun.kr",
+        "representative": "김영록",
+        "start_time": "19:00",
+        "region": "전북",
+        "venue_detail": "장수종합경기장",
+        "registration_period": "2027년4월27일~2026년11월27일",
+        "description": "장수 나이트 트레일 레이스!",
+        "latitude": 35.6402366,
+        "longitude": 127.5198191,
+        "map_address": "전북특별자치도 장수군 장수읍 한누리로 378"
+    },
+    {
+        "year": "2027",
+        "date": "8/15",
+        "month": 8,
+        "day": 15,
+        "day_of_week": "일",
+        "event_name": "제40회 김완기배 UTMB지리산 종주",
+        "tags": [
+            "42km",
+            "40km",
+            "34km",
+            "21km"
+        ],
+        "location": "화엄사,중산리,중산리",
+        "organizer": [
+            "(사)한국산악마라톤목포연맹"
+        ],
+        "phone": "010-3631-1413",
+        "event_id": "42003",
+        "homepage": "http://koreatrail.net",
+        "email": "trail1127@daum.net",
+        "representative": "최기",
+        "start_time": "03:00",
+        "region": "전남",
+        "venue_detail": "화엄사,중산리,중산리",
+        "registration_period": "2026년11월29일~2027년7월31일",
+        "description": "셰계인을 초대하며 함께 달리는 대회입니다.우리의 산이 아름답고 지리산의 역사를 알리는 것입니다,함게 하시면 건강이 찾아옵니다.",
+        "latitude": 35.2563618,
+        "longitude": 127.4975158,
+        "map_address": "전남광주통합특별시 구례군 마산면 화엄사로 539"
+    },
+    {
+        "year": "2027",
+        "date": "9/25",
+        "month": 9,
+        "day": 25,
+        "day_of_week": "토",
+        "event_name": "장수트레일레이스 Fall with 노스페이스",
+        "tags": [
+            "100km",
+            "JTR Miler",
+            "JTR 40J"
+        ],
+        "location": "장수종합경기장",
+        "organizer": [
+            "주식회사 락앤런"
+        ],
+        "phone": "063-353-2025",
+        "event_id": "41998",
+        "homepage": "http://rocknrun.kr",
+        "email": "info@rocknrun.kr",
+        "representative": "김영록",
+        "start_time": "14:00",
+        "region": "전북",
+        "venue_detail": "장수종합경기장",
+        "registration_period": "2027년2월10일~2027년6월10일",
+        "description": "제10회 장수트레일레이스 Fall with 노스페이스",
+        "latitude": 35.6402366,
+        "longitude": 127.5198191,
+        "map_address": "전북특별자치도 장수군 장수읍 한누리로 378"
     },
     {
         "year": "2027",
