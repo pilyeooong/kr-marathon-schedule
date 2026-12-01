@@ -869,6 +869,34 @@
         "month": 3,
         "day": 14,
         "day_of_week": "일",
+        "event_name": "2027성주참외전국마라톤",
+        "tags": [
+            "추후안내"
+        ],
+        "location": "성주별고을운동장",
+        "organizer": [
+            "성주군체육회"
+        ],
+        "phone": "054-931-1414",
+        "event_id": "42005",
+        "homepage": "http://sjmelon.kr",
+        "email": "sjg7330@nate.com",
+        "representative": "이규현",
+        "start_time": "09:00",
+        "region": "경북",
+        "venue_detail": "성주별고을운동장",
+        "registration_period": "2026년12월21일~2026년12월31일",
+        "description": "2027성주참외전국마라톤대회*코스 및 참가신청 추후 안내 예정이오니 홈페이지 참고 바랍니다.",
+        "latitude": 35.9130123,
+        "longitude": 128.2567841,
+        "map_address": "경상북도 성주군 성주읍 참별로 2530"
+    },
+    {
+        "year": "2027",
+        "date": "3/14",
+        "month": 3,
+        "day": 14,
+        "day_of_week": "일",
         "event_name": "2027 부산다대포마라톤",
         "tags": [
             "하프",
@@ -889,6 +917,36 @@
         "venue_detail": "부산 다대포해변공원 도로 앞",
         "registration_period": "2026년11월17일~2026년12월5일",
         "description": "도시, 바다, 그리고 러닝 천혜의 자연경관"
+    },
+    {
+        "year": "2027",
+        "date": "3/14",
+        "month": 3,
+        "day": 14,
+        "day_of_week": "일",
+        "event_name": "제2회 청춘레이스",
+        "tags": [
+            "하프",
+            "10km",
+            "5km"
+        ],
+        "location": "우이천 다목적광장",
+        "organizer": [
+            "행복한가게"
+        ],
+        "phone": "02-877-3335",
+        "event_id": "42010",
+        "homepage": "http://youngrace.kr/",
+        "email": "run@youngrace.kr",
+        "representative": "임서현",
+        "start_time": "09:00",
+        "region": "서울",
+        "venue_detail": "우이천 다목적광장",
+        "registration_period": "2026년12월1일~2027년3월7일",
+        "description": "봄이 오는 우이천에서, 우리함께 달려요!",
+        "latitude": 37.6136331,
+        "longitude": 127.0703982,
+        "map_address": "서울특별시 성북구 석관동 376"
     },
     {
         "year": "2027",
@@ -978,6 +1036,64 @@
         "latitude": 37.5718479,
         "longitude": 126.9761683,
         "map_address": "서울특별시 종로구 세종대로 175"
+    },
+    {
+        "year": "2027",
+        "date": "3/27",
+        "month": 3,
+        "day": 27,
+        "day_of_week": "토",
+        "event_name": "제12회 김대중 평화 마라톤",
+        "tags": [
+            "하프",
+            "10km",
+            "5km"
+        ],
+        "location": "뚝섬한강공원 수변무대",
+        "organizer": [
+            "김대중재단"
+        ],
+        "phone": "02-569-5551",
+        "event_id": "42009",
+        "homepage": "http://kdjrun.kr/",
+        "email": "peace@kdjrun.kr",
+        "representative": "권노갑",
+        "start_time": "08:00",
+        "region": "서울",
+        "venue_detail": "뚝섬한강공원 수변무대",
+        "registration_period": "2026년12월1일~2027년3월21일",
+        "description": "지역사회와 한반도의 미래에 따뜻한 희망을 전하는 평화의 축제가 되기를 바랍니다. 오늘 여러분이 내딛는 한 걸음 한걸음이 서로를 위한 응원이 되고, 내일을 여는 새로운 출발점이 되기를 기대합니다.",
+        "latitude": 37.5288408,
+        "longitude": 127.0720694,
+        "map_address": "서울특별시 광진구 강변북로 2260"
+    },
+    {
+        "year": "2027",
+        "date": "3/27",
+        "month": 3,
+        "day": 27,
+        "day_of_week": "토",
+        "event_name": "제24회 태화강 국제 마라톤",
+        "tags": [
+            "풀",
+            "하프",
+            "10km",
+            "5km"
+        ],
+        "location": "태화강 국가정원 야외공연장",
+        "organizer": [
+            "(주)울산매일신문사"
+        ],
+        "phone": "052-271-8701",
+        "event_id": "42007",
+        "homepage": "http://www.ulsanmaeilmara.com",
+        "email": "ssp257@daum.net",
+        "representative": "이연희",
+        "start_time": "08:20",
+        "region": "울산",
+        "venue_detail": "태화강 국가정원 야외공연장",
+        "registration_period": "2027년1월1일~2027년2월21일",
+        "description": "제24회 태화강국제마라톤대회-  건강친화적 환경도시 울산과 태화강 국가정원을 대·내외에알리고 울산이 세계화, 국제화로 나아갈 수 있는 발판을 마련하며 마라톤을 통해 내외국인이 서로 교감할 수 있는 소통의 장 조성- 마라톤을 통해 울산시민뿐 아니라 전 국민의 참여를 유도해 건전한여가생활로의 축제의 장 마련"
     },
     {
         "year": "2027",
@@ -1197,6 +1313,36 @@
         "month": 4,
         "day": 18,
         "day_of_week": "일",
+        "event_name": "2027 나눔 레이스 인 용인",
+        "tags": [
+            "10km",
+            "5km",
+            "15km"
+        ],
+        "location": "세리박 위드 용인",
+        "organizer": [
+            "한국장애인문화협회 등"
+        ],
+        "phone": "070-7722-1290",
+        "event_id": "42008",
+        "homepage": "http://nanumrun.or.kr/main.php",
+        "email": "kstma0320@naver.com",
+        "representative": "위길숙",
+        "start_time": "08:00",
+        "region": "경기",
+        "venue_detail": "세리박 위드 용인",
+        "registration_period": "2026년12월1일~2026년12월15일",
+        "description": "함께 만들어가는나눔레이스우리가 함께 달릴 때, 더 건강한 세상과 따뜻한 변화를 만듭니다.",
+        "latitude": 37.2385807,
+        "longitude": 127.2125152,
+        "map_address": "경기도 용인시 처인구 경안천로 76"
+    },
+    {
+        "year": "2027",
+        "date": "4/18",
+        "month": 4,
+        "day": 18,
+        "day_of_week": "일",
         "event_name": "제6회 산악울트라 UTMB,ITRA",
         "tags": [
             "90km",
@@ -1302,7 +1448,7 @@
         "start_time": "08:00",
         "region": "경북",
         "venue_detail": "포항종합운동장",
-        "registration_period": "2026년12월1일~2027년1월31일",
+        "registration_period": "2026년12월20일~2027년1월31일",
         "description": "포항을 대표하는 마라톤대회입니다.강변,해변을 달리는 세계적인 마라톤코스입니다.모든 달림이들이 최고기록을 달성할수 있는 대회 입니다",
         "latitude": 36.0086102,
         "longitude": 129.3638275,
@@ -1314,14 +1460,14 @@
         "month": 5,
         "day": 16,
         "day_of_week": "일",
-        "event_name": "제39회지리산UTMB INDEX 및 ITRA",
+        "event_name": "제39회지리산UTMB INDEX/ITRA국제",
         "tags": [
             "48km",
             "40km",
             "34km",
             "21km"
         ],
-        "location": "화엄사주차징",
+        "location": "화엄사주차징성삼재중산리",
         "organizer": [
             "(사)한국산악마라톤전남광주연맹"
         ],
@@ -1332,7 +1478,7 @@
         "representative": "최 기",
         "start_time": "03:00",
         "region": "전남",
-        "venue_detail": "화엄사주차징",
+        "venue_detail": "화엄사주차징성삼재중산리",
         "registration_period": "2026년11월8일~2027년4월31일",
         "description": "제25회 산의낭 임업 및 산불예방 등 공로로 대통령 표창을 수상한 기념으로국제대회를 개최 하니 여러분의 많은 관심 바랍니다.",
         "latitude": 35.2439343,
@@ -1398,6 +1544,36 @@
         "latitude": 36.480058,
         "longitude": 127.2890394,
         "map_address": "세종특별자치시 한누리대로 2130"
+    },
+    {
+        "year": "2027",
+        "date": "5/23",
+        "month": 5,
+        "day": 23,
+        "day_of_week": "일",
+        "event_name": "제4회 마스터즈 하프 마라톤",
+        "tags": [
+            "하프",
+            "10km",
+            "5km"
+        ],
+        "location": "뚝섬한강공원 수변무대",
+        "organizer": [
+            "(사)사회안전예방중앙회"
+        ],
+        "phone": "02-2636-6543",
+        "event_id": "42011",
+        "homepage": "http://mastershalf.kr/",
+        "email": "start@mastershalf.kr",
+        "representative": "전상제",
+        "start_time": "08:00",
+        "region": "서울",
+        "venue_detail": "뚝섬한강공원 수변무대",
+        "registration_period": "2026년12월1일~2027년5월23일",
+        "description": "제4회 마스터즈 하프 마라톤이 참가자 여러분께 안전하고 즐거운 대회, 그리고 도전할 힘을 얻는 뜻깊은 시간이 되기를 바라는 마음으로 준비했습니다.오늘의 모든 순간이 여러분에게 오래 기억될 좋은 추억이 되기를 바랍니다.",
+        "latitude": 37.5315862,
+        "longitude": 127.0667177,
+        "map_address": "서울특별시 광진구 능동로 10"
     },
     {
         "year": "2027",
@@ -1490,14 +1666,14 @@
         "month": 8,
         "day": 15,
         "day_of_week": "일",
-        "event_name": "제40회 김완기배 UTMB지리산 종주",
+        "event_name": "제40회UTMBINDEX/ITRA 지리산 종주",
         "tags": [
-            "42km",
+            "48km",
             "40km",
             "34km",
             "21km"
         ],
-        "location": "화엄사,중산리,중산리",
+        "location": "화엄사성삼재중산리",
         "organizer": [
             "(사)한국산악마라톤목포연맹"
         ],
@@ -1508,7 +1684,7 @@
         "representative": "최기",
         "start_time": "03:00",
         "region": "전남",
-        "venue_detail": "화엄사,중산리,중산리",
+        "venue_detail": "화엄사성삼재중산리",
         "registration_period": "2026년11월29일~2027년7월31일",
         "description": "셰계인을 초대하며 함께 달리는 대회입니다.우리의 산이 아름답고 지리산의 역사를 알리는 것입니다,함게 하시면 건강이 찾아옵니다.",
         "latitude": 35.2563618,
