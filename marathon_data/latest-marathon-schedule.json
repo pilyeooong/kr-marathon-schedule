@@ -17520,35 +17520,6 @@
         "month": 12,
         "day": 6,
         "day_of_week": "일",
-        "event_name": "2026 대전보문산트레일",
-        "tags": [
-            "15km",
-            "10km"
-        ],
-        "location": "오월드 주차장",
-        "organizer": [
-            "명품/파브코리아"
-        ],
-        "phone": "010-3526-9120",
-        "event_id": "41744",
-        "homepage": "http://www.mtrailrun.kr/",
-        "email": "navido@gmail.com",
-        "representative": "김준형/이태재",
-        "start_time": "09:00",
-        "region": "대전",
-        "venue_detail": "오월드 주차장",
-        "registration_period": "2026년8월28일~2026년12월5일",
-        "description": "대전의 명산 보문산 둘레길을 한바퀴도는 명품주로 입니다",
-        "latitude": 34.6059687,
-        "longitude": 127.539156,
-        "map_address": "전남광주통합특별시 여수시 화정면 여산길 79"
-    },
-    {
-        "year": "2026",
-        "date": "12/6",
-        "month": 12,
-        "day": 6,
-        "day_of_week": "일",
         "event_name": "2026 부산브릿지 마라톤",
         "tags": [
             "풀",
@@ -18061,7 +18032,7 @@
         "start_time": "09:00",
         "region": "서울",
         "venue_detail": "신정교하부육상트랙구장",
-        "registration_period": "2026년10월28일~2026년12월8일",
+        "registration_period": "2026년10월28일~2026년12월14일",
         "description": "2027년 정미년! 양껏 달려보자!1월 1일 첫해를 품고, 희망을 향해 달려보자!많은 참여 바랍니다.",
         "latitude": 37.5178604,
         "longitude": 126.8819583,
@@ -18095,6 +18066,31 @@
         "latitude": 35.8282666,
         "longitude": 128.6789763,
         "map_address": "대구광역시 수성구 미술관로 88"
+    },
+    {
+        "year": "2027",
+        "date": "1/9",
+        "month": 1,
+        "day": 9,
+        "day_of_week": "토",
+        "event_name": "2027 서울 불암산트레일",
+        "tags": [
+            "12km"
+        ],
+        "location": "불암산자연공원관리사무소",
+        "organizer": [
+            "명품/파브코리아"
+        ],
+        "phone": "010-3526-9120",
+        "event_id": "41744",
+        "homepage": "http://www.mtrailrun.kr/",
+        "email": "navido@gmail.com",
+        "representative": "김준형/이태재",
+        "start_time": "09:00",
+        "region": "서울",
+        "venue_detail": "불암산자연공원관리사무소",
+        "registration_period": "2026년11월28일~2027년1월8일",
+        "description": "불암산 둘레길과 정상을 지나는 코스입니다"
     },
     {
         "year": "2027",
@@ -18301,7 +18297,7 @@
         "start_time": "9",
         "region": "경기",
         "venue_detail": "화성궁평항일원",
-        "registration_period": "2026년11월23일~2026년11월20일",
+        "registration_period": "2026년11월23일~2027년1월15일",
         "description": "준비중입니다."
     },
     {
