@@ -18069,6 +18069,31 @@
     },
     {
         "year": "2027",
+        "date": "1/4",
+        "month": 1,
+        "day": 4,
+        "day_of_week": "월",
+        "event_name": "2027 네버스탑 1500K 돌파 팀 마라톤",
+        "tags": [
+            "팀마라톤1500K"
+        ],
+        "location": "전국",
+        "organizer": [
+            "컴포트"
+        ],
+        "phone": "031-213-4749",
+        "event_id": "42027",
+        "homepage": "http://comport.kr/sub/NEVERSTOP/index.html",
+        "email": "p474900@gmail.com",
+        "representative": "박종억",
+        "start_time": "00:00",
+        "region": "기타",
+        "venue_detail": "전국",
+        "registration_period": "2026년12월8일~2026년12월31일",
+        "description": "2027 네버스탑 1500K 돌파 팀마라톤15명의 러너 한 팀을 이21일간 총 1,500km를 돌파하는 팀마라톤이번 대회는 전국 250팀, 3,750명 규모로 진행🏆 종합 순위 시상🥇 1위 : 아식스 메타스피드 엣지 도쿄🥈 2위 : 히트코어 롱타이즈 (199,000원)🥉 3위 : 씸실링 바람막이 (189,000원)▪ 4위 : 스트라이드 프로 트레일 러닝 쇼츠 (139,000원)▪ 5위 : 리바이브 리커버리 슈즈 (119,000원)※ 종합 1~5위 입상팀의 팀원 15명 전원에게 해당 리워드를 증정합니다.🎁 단계별 리워드▪ START업템포 엘리트 프로 니삭스 증정(슈퍼 얼리버드 기준)▪ 750K 돌파팀원 15명 전원 컴포트 30,000P 지급▪ 1500K 완주팀원 15명 전원 원하는 리워드 택 1- 퓨리 스포츠 선글라스- 보텍스 러닝 고글- 리스토어 리커버리 슬리퍼👑 팀장 특별 리워드히트코어 롱타이즈 (199,000원)📌 대회 안내▪ 대회 기간 : 2027.01.04 ~ 01.24▪ 모집 규모 : 전국 250팀 / 3,750명▪ 참가 구성 : 팀당 15명▪ 참가 접수 : 12월 8일 오전 10시▪ 슈퍼 얼리버드 : 1인 5만원 / 팀당 75만원자세한 내용은 https://comport.kr/sub/NEVERSTOP/index.html여러분의 멋진 도전을 기대하겠습니다."
+    },
+    {
+        "year": "2027",
         "date": "1/9",
         "month": 1,
         "day": 9,
@@ -18371,7 +18396,7 @@
         ],
         "location": "신정교하부육상트랙구장",
         "organizer": [
-            "(사)대한생활체육마라톤협회"
+            "(사)열린사회자원봉사연합"
         ],
         "phone": "00-1644-4219",
         "event_id": "41989",
@@ -18393,7 +18418,7 @@
         "month": 2,
         "day": 20,
         "day_of_week": "토",
-        "event_name": "2027 희망 청춘 런",
+        "event_name": "2027 낭만러너마라톤",
         "tags": [
             "하프",
             "10km",
@@ -18412,7 +18437,7 @@
         "start_time": "09:00",
         "region": "서울",
         "venue_detail": "신정교 하부 영롱이 억새구장",
-        "registration_period": "2026년11월4일~2027년2월11일",
+        "registration_period": "2026년11월4일~2027년2월14일",
         "description": "청춘의 열정으로 희망을 향해 달리는 2027 희망 청춘 런!서로를 응원하며 새로운 가능성을 향한 한 걸음을 함께해요.",
         "latitude": 37.5178604,
         "longitude": 126.8819583,
@@ -19035,7 +19060,7 @@
         "homepage": "http://dadaeporun.kr",
         "email": "marathon2030@daum.net",
         "representative": "김상중",
-        "start_time": "09:00",
+        "start_time": "08:00",
         "region": "부산",
         "venue_detail": "부산 다대포해변공원 도로 앞",
         "registration_period": "2026년11월17일~2026년12월20일",
@@ -19522,6 +19547,32 @@
     },
     {
         "year": "2027",
+        "date": "4/17",
+        "month": 4,
+        "day": 17,
+        "day_of_week": "토",
+        "event_name": "제6회 산악울트라 UTMB,ITRA",
+        "tags": [
+            "90km",
+            "38km"
+        ],
+        "location": "수서역7번출구",
+        "organizer": [
+            "(사)한국산악마라톤연맹"
+        ],
+        "phone": "02-424-2195",
+        "event_id": "41930",
+        "homepage": "http://koreatrail.net",
+        "email": "komori1127@naver.com",
+        "representative": "최원희",
+        "start_time": "09:00",
+        "region": "서울",
+        "venue_detail": "수서역7번출구",
+        "registration_period": "2026년10월15일~2027년3월31일",
+        "description": "자연 그대로 산과 들을 거침없이 달리며 산불예방을 합니다.대통령 표창 기념으로 하며 청계산과 형제봉 검단산만 고도가 좀 있고 거의 야산입니다."
+    },
+    {
+        "year": "2027",
         "date": "4/18",
         "month": 4,
         "day": 18,
@@ -19578,32 +19629,6 @@
         "latitude": 37.2385807,
         "longitude": 127.2125152,
         "map_address": "경기도 용인시 처인구 경안천로 76"
-    },
-    {
-        "year": "2027",
-        "date": "4/18",
-        "month": 4,
-        "day": 18,
-        "day_of_week": "일",
-        "event_name": "제6회 산악울트라 UTMB,ITRA",
-        "tags": [
-            "90km",
-            "38km"
-        ],
-        "location": "수서역7번출구",
-        "organizer": [
-            "(사)한국산악마라톤연맹"
-        ],
-        "phone": "02-424-2195",
-        "event_id": "41930",
-        "homepage": "http://koreatrail.net",
-        "email": "komori1127@naver.com",
-        "representative": "최원희",
-        "start_time": "09:00",
-        "region": "서울",
-        "venue_detail": "수서역7번출구",
-        "registration_period": "2026년10월15일~2027년3월31일",
-        "description": "자연 그대로 산과 들을 거침없이 달리며 산불예방을 합니다.대통령 표창 기념으로 하며 청계산과 형제봉 검단산만 고도가 좀 있고 거의 야산입니다."
     },
     {
         "year": "2027",
