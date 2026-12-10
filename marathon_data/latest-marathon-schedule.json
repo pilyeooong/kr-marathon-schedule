@@ -14391,7 +14391,7 @@
         "month": 11,
         "day": 7,
         "day_of_week": "토",
-        "event_name": "평화의섬 2026 국무총리기국제생활체육구간 마라톤",
+        "event_name": "평화의섬 2026 국무총리기 생활체육구간마라톤",
         "tags": [
             "구간마라톤"
         ],
@@ -16204,7 +16204,7 @@
         "month": 11,
         "day": 15,
         "day_of_week": "일",
-        "event_name": "제3회 무등산더블하트국제트레일런대회 추가접수",
+        "event_name": "제3회 무등산더블하트국제트레일런",
         "tags": [
             "16km/36km",
             "51.8km"
@@ -16616,7 +16616,7 @@
         "month": 11,
         "day": 22,
         "day_of_week": "일",
-        "event_name": "부산항일학생의거86주년기념 부산시민이어달리기",
+        "event_name": "부산항일학생의거86주년 부산시민이어달리기",
         "tags": [
             "이어달리기16키로"
         ],
@@ -18538,6 +18538,34 @@
         "month": 2,
         "day": 21,
         "day_of_week": "일",
+        "event_name": "2027 고구려마라톤",
+        "tags": [
+            "풀",
+            "하프",
+            "10km",
+            "32Km 코스"
+        ],
+        "location": "성북구 우이천 다목적광장",
+        "organizer": [
+            "러너블 주식회사"
+        ],
+        "phone": "02-2031-1935",
+        "event_id": "42035",
+        "homepage": "http://runable.me",
+        "email": "runable@joins.com",
+        "representative": "류영호",
+        "start_time": "9:00",
+        "region": "서울",
+        "venue_detail": "성북구 우이천 다목적광장",
+        "registration_period": "2026년12월8일~2026년1월22일",
+        "description": "■ 대회명 : 2027 고구려마라톤■ 일시 : 2027년 2월 21일(일)■ 장소 : 서울 성북구 우이천 다목적광장 (성북구 석관동 3번지)■ 종목 : 풀코스, 32km, 하프코스, 10km■ 주최/주관 : 러너블(주)■ 문의 : 02-2031-1935 / runable@joins.com■ 홈페이지 : https://runable.me※ 상세 출발시간, 참가비 및 기념품 안내는 러너블 공식 홈페이지를 참고하시기 바랍니다."
+    },
+    {
+        "year": "2027",
+        "date": "2/21",
+        "month": 2,
+        "day": 21,
+        "day_of_week": "일",
         "event_name": "2027 전마협 청주 무심천 투데이 마라톤",
         "tags": [
             "풀",
@@ -18620,34 +18648,6 @@
         "venue_detail": "여의도(한강) 물빛광장",
         "registration_period": "2026년11월12일~2027년1월10일",
         "description": "-수익금중 소아암어린이 치료비로 기부하는 \"희망드림\" 행사입니다"
-    },
-    {
-        "year": "2027",
-        "date": "2/28",
-        "month": 2,
-        "day": 28,
-        "day_of_week": "일",
-        "event_name": "2027 고구려마라톤",
-        "tags": [
-            "풀",
-            "하프",
-            "10km",
-            "32km"
-        ],
-        "location": "한강시민공원 뚝섬유원지 수변마",
-        "organizer": [
-            "러너블(주)"
-        ],
-        "phone": "02-2031-1935",
-        "event_id": "42015",
-        "homepage": "http://runable.me",
-        "email": "runable@joins.com",
-        "representative": "류영호",
-        "start_time": "08:00",
-        "region": "서울",
-        "venue_detail": "한강시민공원 뚝섬유원지 수변마",
-        "registration_period": "2026년11월20일~2027년1월21일",
-        "description": "■ 대회명 : 2027 고구려마라톤■ 일시 : 2027년 2월 28일(일) 예정■ 장소 : 서울 한강시민공원 뚝섬유원지 수변마당■ 종목 : 풀코스, 32km, 하프코스, 10km■ 주최/주관 : 러너블(주)■ 문의 : 02-2031-1935 / runable@joins.com■ 홈페이지 : https://runable.me※ 상세 출발시간, 참가비 및 기념품 안내는 러너블 공식 홈페이지를 참고하시기 바랍니다."
     },
     {
         "year": "2027",
@@ -18831,6 +18831,33 @@
         "latitude": 37.5315862,
         "longitude": 127.0667177,
         "map_address": "서울특별시 광진구 능동로 10"
+    },
+    {
+        "year": "2027",
+        "date": "3/6",
+        "month": 3,
+        "day": 6,
+        "day_of_week": "토",
+        "event_name": "2027 안양천 새봄맞이 마라톤",
+        "tags": [
+            "하프",
+            "10km",
+            "5km"
+        ],
+        "location": "신정교 하부 영롱이 억새구장",
+        "organizer": [
+            "(사)국민성공시대"
+        ],
+        "phone": "02-569-5551",
+        "event_id": "42039",
+        "homepage": "http://new-spring.kr/",
+        "email": " run@new-spring.kr",
+        "representative": "윤현",
+        "start_time": "09:00",
+        "region": "서울",
+        "venue_detail": "신정교 하부 영롱이 억새구장",
+        "registration_period": "2026년12월9일~2027년2월28일",
+        "description": "2027년 3월 6일(토) 아침, 겨울을 지나 새봄을 맞는 안양천에서 여러분과 출발선에 섭니다. 첫 마라톤에 도전하는 분도, 새로운 기록을 준비해 온 분도 각자의 페이스로 안양천의 봄을 느껴보시기 바랍니다."
     },
     {
         "year": "2027",
@@ -19288,7 +19315,7 @@
         "organizer": [
             "강원도민일보"
         ],
-        "phone": "010-6328-4600",
+        "phone": "033-260-9351",
         "event_id": "42014",
         "homepage": "http://ccpmarathon.kr/spring",
         "email": "yunsw@kado.net",
@@ -19490,6 +19517,53 @@
         "month": 4,
         "day": 10,
         "day_of_week": "토",
+        "event_name": "2027 월드런 마라톤 페스타",
+        "tags": [
+            "풀",
+            "하프",
+            "10km",
+            "5km"
+        ],
+        "location": "금산세계인삼엑스포광장",
+        "organizer": [
+            "전국마라톤협회"
+        ],
+        "phone": "042- 638-1080",
+        "event_id": "42040",
+        "homepage": "http://mara1080.com/event/3dfc6737-6633-40a0-bffb-0d07c69d638a",
+        "email": " jeonmahyeop@naver.com",
+        "representative": "장영기",
+        "start_time": "8:00",
+        "region": "충남",
+        "venue_detail": "금산세계인삼엑스포광장",
+        "registration_period": "2026년12월9일~2027년3월31일",
+        "description": "2027월드런 마라톤 페스타 풍성한 기념품!"
+    },
+    {
+        "year": "2027",
+        "date": "4/10",
+        "month": 4,
+        "day": 10,
+        "day_of_week": "토",
+        "event_name": "제23회 청남대울트라마라톤대회",
+        "tags": [
+            "100km"
+        ],
+        "location": "청남대",
+        "organizer": [
+            "청남대울트라마라톤조직위"
+        ],
+        "phone": "010-2402-3604",
+        "event_id": "42034",
+        "homepage": "http://cndu.kr",
+        "email": "cjmarathon1004@naver.com"
+    },
+    {
+        "year": "2027",
+        "date": "4/10",
+        "month": 4,
+        "day": 10,
+        "day_of_week": "토",
         "event_name": "제16회 양천마라톤대회",
         "tags": [
             "하프",
@@ -19514,6 +19588,33 @@
         "latitude": 37.5183647,
         "longitude": 126.8776954,
         "map_address": "서울특별시 양천구 안양천로 812"
+    },
+    {
+        "year": "2027",
+        "date": "4/11",
+        "month": 4,
+        "day": 11,
+        "day_of_week": "일",
+        "event_name": "제2회 안양천 벚꽃 마라톤",
+        "tags": [
+            "하프",
+            "10km",
+            "5km"
+        ],
+        "location": "안양천 영롱이 억새구장",
+        "organizer": [
+            "(사)대한생활체육연맹"
+        ],
+        "phone": "02-2636-7775",
+        "event_id": "42037",
+        "homepage": "http://flowerrun.kr/",
+        "email": "run@flowerrun.kr",
+        "representative": "김제오",
+        "start_time": "09:00",
+        "region": "서울",
+        "venue_detail": "안양천 영롱이 억새구장",
+        "registration_period": "2026년12월9일~2027년4월4일",
+        "description": "본 대회는 러너들이 가장 사랑하는 코스 중 하나인 안양천변을 따라, 흐드러지게 핀 벚꽃 사이를 달리는 최고의 봄 축제입니다."
     },
     {
         "year": "2027",
@@ -19782,6 +19883,33 @@
         "latitude": 37.5263362,
         "longitude": 126.9336402,
         "map_address": "서울특별시 영등포구 여의동로 330"
+    },
+    {
+        "year": "2027",
+        "date": "5/22",
+        "month": 5,
+        "day": 22,
+        "day_of_week": "토",
+        "event_name": "제2회 안양천 장미꽃 축제 마라톤",
+        "tags": [
+            "하프",
+            "10km",
+            "5km"
+        ],
+        "location": "신정교 하부 영롱이 억새구장",
+        "organizer": [
+            "(사)대한생활체육연맹"
+        ],
+        "phone": "02-2636-7775",
+        "event_id": "42038",
+        "homepage": "http://roserun.kr/",
+        "email": "start@roserun.kr",
+        "representative": "김제오",
+        "start_time": "09:00",
+        "region": "서울",
+        "venue_detail": "신정교 하부 영롱이 억새구장",
+        "registration_period": "2026년12월9일~2027년5월16일",
+        "description": "장미가 피어진 안양천을 따라 걷고 달리며 계절을 만나는 마라톤입니다.기록보다 과정에 집중하는 도심 속 러닝축제에서 장미길과 함께 특별한 하루를 경험해 보세요."
     },
     {
         "year": "2027",
