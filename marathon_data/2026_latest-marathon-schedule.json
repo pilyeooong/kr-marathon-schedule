@@ -17871,32 +17871,6 @@
         "month": 12,
         "day": 13,
         "day_of_week": "일",
-        "event_name": "부산금정산성트레일",
-        "tags": [
-            "18km",
-            "10km"
-        ],
-        "location": "금정산성공원",
-        "organizer": [
-            "파브코리아/명품"
-        ],
-        "phone": "010-3526-9120",
-        "event_id": "41642",
-        "homepage": "http://www.mtrailrun.kr/",
-        "email": "etetgo@hanmail.net",
-        "representative": "이태재",
-        "start_time": "09:00",
-        "region": "부산",
-        "venue_detail": "금정산성공원",
-        "registration_period": "2026년8월15일~2026년12월12일",
-        "description": "부산의 진산 금정산성을 따라 한바퀴도는 코스입니다"
-    },
-    {
-        "year": "2026",
-        "date": "12/13",
-        "month": 12,
-        "day": 13,
-        "day_of_week": "일",
         "event_name": "2026 시즌마감마라톤대회",
         "tags": [
             "하프",

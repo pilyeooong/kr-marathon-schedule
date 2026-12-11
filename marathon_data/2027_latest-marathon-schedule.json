@@ -199,6 +199,32 @@
     },
     {
         "year": "2027",
+        "date": "1/17",
+        "month": 1,
+        "day": 17,
+        "day_of_week": "일",
+        "event_name": "광주 무등산트레일",
+        "tags": [
+            "20km",
+            "12km"
+        ],
+        "location": "증심사버스종점 표지석앞",
+        "organizer": [
+            "파브코리아/명품"
+        ],
+        "phone": "010-3526-9120",
+        "event_id": "41642",
+        "homepage": "http://www.mtrailrun.kr/",
+        "email": "etetgo@hanmail.net",
+        "representative": "이태재",
+        "start_time": "08:00",
+        "region": "광주",
+        "venue_detail": "증심사버스종점 표지석앞",
+        "registration_period": "2026년12월6일~2027년1월16일",
+        "description": "광주의 명산 무등산을 한바퀴도는 코스입니다"
+    },
+    {
+        "year": "2027",
         "date": "1/23",
         "month": 1,
         "day": 23,
@@ -1807,7 +1833,7 @@
         "start_time": "08:00",
         "region": "경북",
         "venue_detail": "포항종합운동장",
-        "registration_period": "2026년12월20일~2027년1월31일",
+        "registration_period": "2026년12월17일~2027년1월31일",
         "description": "포항을 대표하는 마라톤대회입니다.강변,해변을 달리는 세계적인 마라톤코스입니다.모든 달림이들이 최고기록을 달성할수 있는 대회 입니다",
         "latitude": 36.0086102,
         "longitude": 129.3638275,
@@ -1889,13 +1915,13 @@
         ],
         "location": "신정교 하부 영롱이 억새구장",
         "organizer": [
-            "(사)대한생활체육연맹"
+            "(사)행복한가게"
         ],
         "phone": "02-2636-7775",
         "event_id": "42038",
         "homepage": "http://roserun.kr/",
         "email": "start@roserun.kr",
-        "representative": "김제오",
+        "representative": "임서현",
         "start_time": "09:00",
         "region": "서울",
         "venue_detail": "신정교 하부 영롱이 억새구장",
