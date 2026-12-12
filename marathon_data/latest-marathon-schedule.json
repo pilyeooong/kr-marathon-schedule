@@ -18068,31 +18068,6 @@
     },
     {
         "year": "2027",
-        "date": "1/9",
-        "month": 1,
-        "day": 9,
-        "day_of_week": "토",
-        "event_name": "2027 서울 불암산트레일",
-        "tags": [
-            "12km"
-        ],
-        "location": "불암산자연공원관리사무소",
-        "organizer": [
-            "명품/파브코리아"
-        ],
-        "phone": "010-3526-9120",
-        "event_id": "41744",
-        "homepage": "http://www.mtrailrun.kr/",
-        "email": "navido@gmail.com",
-        "representative": "김준형/이태재",
-        "start_time": "09:00",
-        "region": "서울",
-        "venue_detail": "불암산자연공원관리사무소",
-        "registration_period": "2026년11월28일~2027년1월8일",
-        "description": "불암산 둘레길과 정상을 지나는 코스입니다"
-    },
-    {
-        "year": "2027",
         "date": "1/10",
         "month": 1,
         "day": 10,
@@ -18411,6 +18386,32 @@
         "latitude": 37.5178604,
         "longitude": 126.8819583,
         "map_address": "서울특별시 영등포구 영등포로2길 62"
+    },
+    {
+        "year": "2027",
+        "date": "2/14",
+        "month": 2,
+        "day": 14,
+        "day_of_week": "일",
+        "event_name": "2027 대구 붕어빵트레일",
+        "tags": [
+            "22km",
+            "10km"
+        ],
+        "location": "앞산 강당골입구",
+        "organizer": [
+            "파브코리아/명품"
+        ],
+        "phone": "010-3526-9120",
+        "event_id": "41744",
+        "homepage": "http://www.mtrailrun.kr/",
+        "email": "navido@gmail.com",
+        "representative": "김준형/이태재",
+        "start_time": "09:00",
+        "region": "대구",
+        "venue_detail": "앞산 강당골입구",
+        "registration_period": "2026년12월1일~2027년2월13일",
+        "description": "대구 앞산자락길을 돌아오는 코스인데달리고 나면 코스가 붕어빵의 모습과 흡사합니다"
     },
     {
         "year": "2027",
