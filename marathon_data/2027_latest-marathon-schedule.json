@@ -664,7 +664,7 @@
         "start_time": "08:00",
         "region": "서울",
         "venue_detail": "여의도(한강) 물빛광장",
-        "registration_period": "2026년11월12일~2027년1월10일",
+        "registration_period": "2026년11월12일~2027년1월19일",
         "description": "-수익금중 소아암어린이 치료비로 기부하는 \"희망드림\" 행사입니다"
     },
     {
@@ -1336,13 +1336,13 @@
         ],
         "phone": "052-271-8701",
         "event_id": "42007",
-        "homepage": "http://www.ulsanmaeilmara.com",
+        "homepage": "http://marathon.iusm.co.kr",
         "email": "ssp257@daum.net",
         "representative": "이연희",
         "start_time": "08:20",
         "region": "울산",
         "venue_detail": "태화강 국가정원 야외공연장",
-        "registration_period": "2027년1월1일~2027년2월21일",
+        "registration_period": "2027년1월11일~2027년2월4일",
         "description": "제24회 태화강국제마라톤대회-  건강친화적 환경도시 울산과 태화강 국가정원을 대·내외에알리고 울산이 세계화, 국제화로 나아갈 수 있는 발판을 마련하며 마라톤을 통해 내외국인이 서로 교감할 수 있는 소통의 장 조성- 마라톤을 통해 울산시민뿐 아니라 전 국민의 참여를 유도해 건전한여가생활로의 축제의 장 마련"
     },
     {
@@ -1723,6 +1723,33 @@
         "month": 4,
         "day": 17,
         "day_of_week": "토",
+        "event_name": "2027 무안 해안 노을길 걷기 및 마라톤",
+        "tags": [
+            "하프",
+            "10km",
+            "5km"
+        ],
+        "location": "무안 낙지공원",
+        "organizer": [
+            "전국마라톤협회"
+        ],
+        "phone": "042-638-1080",
+        "event_id": "42050",
+        "homepage": "http://https://mara1080.com/event/8f263431-f721-425d-b16a-e20727c3e11e",
+        "email": " jeonmahyeop@naver.com",
+        "representative": "장영기",
+        "start_time": "9:00",
+        "region": "전남",
+        "venue_detail": "무안 낙지공원",
+        "registration_period": "2026년12월16일~2027년3월31일",
+        "description": "2027 무안 해안 노을길 마라톤에 초대합니다."
+    },
+    {
+        "year": "2027",
+        "date": "4/17",
+        "month": 4,
+        "day": 17,
+        "day_of_week": "토",
         "event_name": "제6회 산악울트라 UTMB,ITRA",
         "tags": [
             "90km",
@@ -1742,6 +1769,33 @@
         "venue_detail": "수서역7번출구",
         "registration_period": "2026년10월15일~2027년3월31일",
         "description": "자연 그대로 산과 들을 거침없이 달리며 산불예방을 합니다.대통령 표창 기념으로 하며 청계산과 형제봉 검단산만 고도가 좀 있고 거의 야산입니다."
+    },
+    {
+        "year": "2027",
+        "date": "4/18",
+        "month": 4,
+        "day": 18,
+        "day_of_week": "일",
+        "event_name": "2027 송도이봉주 마라톤",
+        "tags": [
+            "하프",
+            "10km",
+            "5km"
+        ],
+        "location": "인천대학교 송도캠퍼스",
+        "organizer": [
+            "인천광역시육상연맹"
+        ],
+        "phone": "00-1866-1718",
+        "event_id": "42049",
+        "homepage": "http://runsongdo.co.kr",
+        "email": "isang102@naver.com",
+        "representative": "정일종",
+        "start_time": "08:00",
+        "region": "인천",
+        "venue_detail": "인천대학교 송도캠퍼스",
+        "registration_period": "2026년12월22일~2027년3월19일",
+        "description": "2026.12.22일 오후2시 오픈!조기마감 될 수 있습니다."
     },
     {
         "year": "2027",
@@ -1786,7 +1840,7 @@
         ],
         "location": "세리박 위드 용인",
         "organizer": [
-            "한국장애인문화협회 등"
+            "2027나눔레이스 조직위원회"
         ],
         "phone": "070-7722-1290",
         "event_id": "42008",
@@ -1918,6 +1972,31 @@
         "latitude": 36.0086102,
         "longitude": 129.3638275,
         "map_address": "경상북도 포항시 남구 희망대로 810"
+    },
+    {
+        "year": "2027",
+        "date": "5/2",
+        "month": 5,
+        "day": 2,
+        "day_of_week": "일",
+        "event_name": "제5회 덕유산 육십령 구천동종주",
+        "tags": [
+            "33km"
+        ],
+        "location": "육십령휴게소",
+        "organizer": [
+            "(사)한국산악마라톤연맹"
+        ],
+        "phone": "02-424-2195",
+        "event_id": "42028",
+        "homepage": "http://koreatrail.net",
+        "email": "scthetory@naver.com",
+        "representative": "최원희",
+        "start_time": "03:00",
+        "region": "경남",
+        "venue_detail": "육십령휴게소",
+        "registration_period": "2026년12월8일~2027년4월31일",
+        "description": "제5회 덕유산 육십령–구천동 종주 Climbathon함께 달리면 멀리 갈 수 있습니다.백두대간의 장엄한 능선, 덕유산을 한 번에 넘는 도전이 시작됩니다.경남과 전북의 경계인 육십령에서 출발해 남덕유산, 삿갓봉, 무룡산을 지나고, 덕유산 최고봉 향적봉(1,614m)을 넘어 무주구천동까지 이어지는 약 33km 육구종주 코스를 달립니다.해발 1,000m가 넘는 고원 능선을 따라 펼쳐지는 탁 트인 조망, 굽이치는 산줄기, 그리고 구천동 계곡으로 내려서는 마지막 길까지. 덕유산의 모든 얼굴을 하루 안에 만나는 특별한 레이스입니다.기록보다 완주를, 경쟁보다 동행을 생각하는 대회입니다.자연을 지키며 함께 달리는 모든 러너에게 잊지 못할 하루를 선물합니다.대회 개요대회명: 제5회 덕유산 육십령–구천동 종주 Climbathon일시: 2026년 5월 2일 03:00출발: 육십령휴게소 (전북특별자치도 장수군 장계면 육십령로 1012)도착: 무주구천동 주차장 (삼공주차장)코스: 육십령 → 할미봉 → 서봉 → 남덕유산 → 삿갓봉 → 무룡산 → 동엽령 → 백암봉 → 중봉 → 향적봉 → 백련사 → 구천동 (약 33km)주최: (사)한국산악마라톤연맹문의: 02-424-2195"
     },
     {
         "year": "2027",
