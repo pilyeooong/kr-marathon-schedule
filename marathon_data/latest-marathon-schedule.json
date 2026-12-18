@@ -18809,6 +18809,33 @@
         "month": 3,
         "day": 1,
         "day_of_week": "월",
+        "event_name": "서대문독립민주마라톤",
+        "tags": [
+            "10km",
+            "5km",
+            "3.1km 걷기"
+        ],
+        "location": "서대문형무소공원",
+        "organizer": [
+            "서대문독립민주마라톤집행위"
+        ],
+        "phone": "02-303-9130",
+        "event_id": "42051",
+        "homepage": "http://sdmrun.com",
+        "email": "contact@sdmrun.com",
+        "representative": "장수정",
+        "start_time": "07:00",
+        "region": "서울",
+        "venue_detail": "서대문형무소공원",
+        "registration_period": "2026년12월17일~2027년1월28일",
+        "description": "독립을 기억하고, 민주를 잇고, 함께 달립니다.“서대문독립민주마라톤에서 달려요”일시: 2027. 3. 1(월) 오전 07:00장소: 서대문형무소역사관내용: 3.1km 걷기 / 5.18km, 10km 마라톤 대회신청방법: 홈페이지를 통해 신청http://sdmrun.com신청기간: 2027. 1. 28까지주최: 사단법인 서대문공동체라디오후원: 서대문구청문의: 서대문독립민주마라톤 사무국02-303-9130* 2027 서대문독립민주마라톤 수익금의 일부는 독립민주유공자 지원을 위해 기부됩니다."
+    },
+    {
+        "year": "2027",
+        "date": "3/1",
+        "month": 3,
+        "day": 1,
+        "day_of_week": "월",
         "event_name": "2027 머니투데이방송 삼일절 마라톤",
         "tags": [
             "하프",
@@ -18948,6 +18975,34 @@
         "latitude": 37.5308485,
         "longitude": 126.9277457,
         "map_address": "서울특별시 영등포구 한강남자전거길 1451"
+    },
+    {
+        "year": "2027",
+        "date": "3/13",
+        "month": 3,
+        "day": 13,
+        "day_of_week": "토",
+        "event_name": "제5회 코리아 오픈 레이스",
+        "tags": [
+            "하프",
+            "10km",
+            "5km",
+            "마니아"
+        ],
+        "location": "서울 뚝섬한강공원 수변광장",
+        "organizer": [
+            "컬처런"
+        ],
+        "phone": "02-3210-1666",
+        "event_id": "42052",
+        "homepage": "http://www.koreaopenrace.com",
+        "email": "runct@naver.com",
+        "representative": "강동엽",
+        "start_time": ":",
+        "region": "서울",
+        "venue_detail": "서울 뚝섬한강공원 수변광장",
+        "registration_period": "2026년12월18일~2027년1월31일",
+        "description": "2027년 3월 13일 토요일 오전 9시 출발! 제5회 코리아오픈레이스를 서울 뚝섬한강공원 수변광장에서 개최하오니 동호인 및 달림이 참가자 여러분의 많은 참여와 성원 부탁드립니다."
     },
     {
         "year": "2027",
@@ -19615,6 +19670,33 @@
         "latitude": 37.5183647,
         "longitude": 126.8776954,
         "map_address": "서울특별시 양천구 안양천로 812"
+    },
+    {
+        "year": "2027",
+        "date": "4/11",
+        "month": 4,
+        "day": 11,
+        "day_of_week": "일",
+        "event_name": "2027 부안해변마라톤",
+        "tags": [
+            "하프",
+            "10km",
+            "5km"
+        ],
+        "location": "부안군 변산해수욕장",
+        "organizer": [
+            "부안군육상연맹"
+        ],
+        "phone": "010-0625-9898",
+        "event_id": "42053",
+        "homepage": "http://buan.myrunup.kr",
+        "email": "7focus@naver.com",
+        "representative": "박동훈",
+        "start_time": "09:00",
+        "region": "전북",
+        "venue_detail": "부안군 변산해수욕장",
+        "registration_period": "2026년12월30일~2027년1월31일",
+        "description": "부안해변마라톤대회는 전통있는 변산반도 변산해수욕장에서 멋진 해안길을 따라 진행되는 힐링마라톤대회로 대회뿐만아니라 주변 관광과 먹거리 볼거리를 마음껏 만끽할 수 매력적인 축제입니다."
     },
     {
         "year": "2027",
