@@ -1974,6 +1974,34 @@
         "month": 4,
         "day": 24,
         "day_of_week": "토",
+        "event_name": "2027 서천마라톤",
+        "tags": [
+            "하프",
+            "10km",
+            "5km",
+            "3km가족런"
+        ],
+        "location": "서천종합운동장",
+        "organizer": [
+            "서천군체육회. 서천육상연맹"
+        ],
+        "phone": "02-2647-4488",
+        "event_id": "42055",
+        "homepage": "http://scrun.co.kr/",
+        "email": "yck0423@hanmail.net",
+        "representative": "윤찬기",
+        "start_time": "08:30",
+        "region": "충남",
+        "venue_detail": "서천종합운동장",
+        "registration_period": "2026년12월22일~2027년2월28일",
+        "description": "이봉주 선수와 함께하는 \"2027 서천마라톤\"에 마라톤가족 여러분을 모십니다가족이 함께하는 3km 가족런에도 많은 관심 부탁 드립니다"
+    },
+    {
+        "year": "2027",
+        "date": "4/24",
+        "month": 4,
+        "day": 24,
+        "day_of_week": "토",
         "event_name": "2027 강릉 옥계헌화로11k RUN",
         "tags": [
             "11k-개인",
