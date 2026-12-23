@@ -1834,7 +1834,7 @@
         "month": 4,
         "day": 17,
         "day_of_week": "토",
-        "event_name": "제6회 산악울트라 UTMB,ITRA",
+        "event_name": "제6회 산악울트라 UTMB,ITRA트래킹",
         "tags": [
             "90km",
             "38km"
@@ -2169,7 +2169,7 @@
         "month": 5,
         "day": 16,
         "day_of_week": "일",
-        "event_name": "제39회지리산UTMB INDEX/ITRA국제",
+        "event_name": "제39회UTMB INDEX/ITRA지리산트레킹",
         "tags": [
             "48km",
             "40km",
@@ -2485,7 +2485,7 @@
         "month": 8,
         "day": 15,
         "day_of_week": "일",
-        "event_name": "제40회UTMBINDEX/ITRA 지리산 종주",
+        "event_name": "제40회UTMBINDEX/ITRA 지리산트레킹",
         "tags": [
             "48km",
             "40km",
