@@ -174,6 +174,32 @@
     },
     {
         "year": "2027",
+        "date": "1/16",
+        "month": 1,
+        "day": 16,
+        "day_of_week": "토",
+        "event_name": "2027 전마협 새해맞이 무료초청10k 런",
+        "tags": [
+            "10km",
+            "5km"
+        ],
+        "location": "금산세계인삼엑스포광장",
+        "organizer": [
+            "전국마라톤협회"
+        ],
+        "phone": "042- 638-1080",
+        "event_id": "42067",
+        "homepage": "http://mara1080.com/event/a78b48b3-2703-4fda-bdc7-5598f5154fc5",
+        "email": " jeonmahyeop@naver.com",
+        "representative": "장영기",
+        "start_time": "10:00",
+        "region": "충남",
+        "venue_detail": "금산세계인삼엑스포광장",
+        "registration_period": "2026년12월23일~2027년1월10일",
+        "description": "2027전마협 새해 맞이 무료 초청10k 런"
+    },
+    {
+        "year": "2027",
         "date": "1/17",
         "month": 1,
         "day": 17,
@@ -197,6 +223,31 @@
         "venue_detail": "증심사버스종점 표지석앞",
         "registration_period": "2026년12월6일~2027년1월16일",
         "description": "광주의 명산 무등산을 한바퀴도는 코스입니다"
+    },
+    {
+        "year": "2027",
+        "date": "1/23",
+        "month": 1,
+        "day": 23,
+        "day_of_week": "토",
+        "event_name": "2027 똥바람 알통구보대회",
+        "tags": [
+            "6.32km"
+        ],
+        "location": "철원군 승일공원 일원",
+        "organizer": [
+            "(재)철원문화재단"
+        ],
+        "phone": "031-821-9902",
+        "event_id": "42064",
+        "homepage": "http://winterrun.co.kr",
+        "email": "없음",
+        "representative": "이관수",
+        "start_time": ":",
+        "region": "강원",
+        "venue_detail": "철원군 승일공원 일원",
+        "registration_period": "2026년12월24일~2027년1월15일",
+        "description": "2027년 겨울을 맞이해 2027 철원 똥바람 알통구보대회를 개최합니다접수는 2026년 12월 24일 오전 10시부터 시작됩니다많은 참여바랍니다감사합니다"
     },
     {
         "year": "2027",
@@ -491,36 +542,6 @@
         "latitude": 35.5061916,
         "longitude": 128.7476,
         "map_address": "밀양시 밀양대로 2057-21"
-    },
-    {
-        "year": "2027",
-        "date": "2/20",
-        "month": 2,
-        "day": 20,
-        "day_of_week": "토",
-        "event_name": "2027 전마협 청주 무심천 투데이 마라톤",
-        "tags": [
-            "하프",
-            "10km",
-            "5km"
-        ],
-        "location": "청주 무심천 롤러스케이트장",
-        "organizer": [
-            "전국마라톤협회"
-        ],
-        "phone": "042-638-1080",
-        "event_id": "41877",
-        "homepage": "http://mara1080.com/event/3a1225a6-b473-4fb7-8f26-cda304cff617",
-        "email": "jangmd@naver.com",
-        "representative": "장영기",
-        "start_time": ":",
-        "region": "충북",
-        "venue_detail": "청주 무심천 롤러스케이트장",
-        "registration_period": "2026년9월16일~2026년12월25일",
-        "description": "2027 전마협 청주 무심천 투데이 마라톤대회 (토)선착순 4,000명접수 및 입금자순 마감됩니다!",
-        "latitude": 36.6401245,
-        "longitude": 127.4828284,
-        "map_address": "충청북도 청주시 서원구 무심천자전거길 550"
     },
     {
         "year": "2027",
@@ -827,6 +848,34 @@
         "month": 3,
         "day": 1,
         "day_of_week": "월",
+        "event_name": "3·1절 108주년 기념 마라톤",
+        "tags": [
+            "하프",
+            "10km",
+            "5km"
+        ],
+        "location": "국립인천대학교 송도캠퍼스 동문",
+        "organizer": [
+            "기호일보",
+            "로드스포츠"
+        ],
+        "phone": "00-1600-3962",
+        "event_id": "42066",
+        "homepage": "http://31day.co.kr/",
+        "email": "road42195@naver.com",
+        "representative": "기호일보",
+        "start_time": "8",
+        "region": "경기",
+        "venue_detail": "국립인천대학교 송도캠퍼스 동문",
+        "registration_period": "2026년12월23일~2027년2월5일",
+        "description": ""
+    },
+    {
+        "year": "2027",
+        "date": "3/1",
+        "month": 3,
+        "day": 1,
+        "day_of_week": "월",
         "event_name": "서대문독립민주마라톤",
         "tags": [
             "10km",
@@ -904,6 +953,34 @@
         "venue_detail": "신정교 하부 영롱이 억새구장",
         "registration_period": "2026년12월9일~2027년2월28일",
         "description": "2027년 3월 6일(토) 아침, 겨울을 지나 새봄을 맞는 안양천에서 여러분과 출발선에 섭니다. 첫 마라톤에 도전하는 분도, 새로운 기록을 준비해 온 분도 각자의 페이스로 안양천의 봄을 느껴보시기 바랍니다."
+    },
+    {
+        "year": "2027",
+        "date": "3/6",
+        "month": 3,
+        "day": 6,
+        "day_of_week": "토",
+        "event_name": "김해 부추 마라톤",
+        "tags": [
+            "하프",
+            "10km",
+            "5km"
+        ],
+        "location": "김해대동생태체육공원 축구장",
+        "organizer": [
+            "김해대동면체육회",
+            "전국러닝협회"
+        ],
+        "phone": "042-710-2058",
+        "event_id": "42059",
+        "homepage": "http://www.gimhae-buchu.kr/",
+        "email": " joinkrunning@gmail.com",
+        "representative": "윤세준",
+        "start_time": "09:00",
+        "region": "경남",
+        "venue_detail": "김해대동생태체육공원 축구장",
+        "registration_period": "2026년12월22일~2027년2월24일",
+        "description": "러닝과 마라톤을 사랑하는 여러분을 「2027 김해 부추 마라톤」에 초대합니다."
     },
     {
         "year": "2027",
@@ -1527,6 +1604,33 @@
         "month": 4,
         "day": 3,
         "day_of_week": "토",
+        "event_name": "2027 제2회 영암벚꽃전국마라톤대회",
+        "tags": [
+            "10km",
+            "5km"
+        ],
+        "location": "왕인박사유적지 일원",
+        "organizer": [
+            "영암군",
+            "영암군체육회"
+        ],
+        "phone": "00-1600-4525",
+        "event_id": "42060",
+        "homepage": "http://yeongamrun.kr/",
+        "email": "hgplan@naver.com",
+        "representative": "박광열",
+        "start_time": "09",
+        "region": "전남",
+        "venue_detail": "왕인박사유적지 일원",
+        "registration_period": "2026년12월28일~2027년2월28일",
+        "description": "영암 왕인박사유적지일원에서 펼쳐지는 제2회 영암벚꽃전국마라톤대회봄날 벚꽃과함께 달려보세요"
+    },
+    {
+        "year": "2027",
+        "date": "4/3",
+        "month": 4,
+        "day": 3,
+        "day_of_week": "토",
         "event_name": "장수트레일레이스 Spring 노스페이스",
         "tags": [
             "JTR 70",
@@ -1579,6 +1683,60 @@
         "latitude": 37.5263362,
         "longitude": 126.9336402,
         "map_address": "서울특별시 영등포구 여의동로 330"
+    },
+    {
+        "year": "2027",
+        "date": "4/4",
+        "month": 4,
+        "day": 4,
+        "day_of_week": "일",
+        "event_name": "2027 서울봄꽃레이스",
+        "tags": [
+            "하프",
+            "10km",
+            "5km"
+        ],
+        "location": "신정교하부육상트랙구장",
+        "organizer": [
+            "(사)대한생활체육마라톤협회"
+        ],
+        "phone": "00-1644-4219",
+        "event_id": "42065",
+        "homepage": "http://www.xn--js0b99nl8d01ed7b48jylb.kr/",
+        "email": "km4219@daum.net",
+        "representative": "이규운",
+        "start_time": "09:00",
+        "region": "서울",
+        "venue_detail": "신정교하부육상트랙구장",
+        "registration_period": "2026년12월25일~2027년3월15일",
+        "description": "오늘은 벚꽃 만개, 우리는 웃음이 만개!올해 제4회 2027 서울봄꽃레이스가 안양천 벚꽃 만개 시즌에개최가 되었습니다.벚꽃이 만개한 서울의 봄, 꽃길을 함께 달리며특별한 추억을 만드시기 바랍니다.감사합니다."
+    },
+    {
+        "year": "2027",
+        "date": "4/4",
+        "month": 4,
+        "day": 4,
+        "day_of_week": "일",
+        "event_name": "국립창원대&MBC경남 제3회 벚꽃마라톤",
+        "tags": [
+            "10km",
+            "5km"
+        ],
+        "location": "국립창원대학교 일원",
+        "organizer": [
+            "국립창원대학교",
+            "MBC경남"
+        ],
+        "phone": "055-213-2674",
+        "event_id": "42062",
+        "homepage": "http://run.cwnu.ac.kr",
+        "email": "cwnusports@changwon.ac.kr",
+        "representative": "이근철",
+        "start_time": "08:30",
+        "region": "경남",
+        "venue_detail": "국립창원대학교 일원",
+        "registration_period": "2027년1월11일~2027년2월12일",
+        "description": "국립창원대학교와 MBC경남이 함께하는 제3회 벚꽃마라톤 대회에 많은 관심과 참여 바랍니다."
     },
     {
         "year": "2027",
@@ -1658,6 +1816,32 @@
         "event_id": "42034",
         "homepage": "http://cndu.kr",
         "email": "cjmarathon1004@naver.com"
+    },
+    {
+        "year": "2027",
+        "date": "4/10",
+        "month": 4,
+        "day": 10,
+        "day_of_week": "토",
+        "event_name": "2027 성남 런 페스티벌(예정)",
+        "tags": [
+            "10km",
+            "5km"
+        ],
+        "location": "탄천종합운동장",
+        "organizer": [
+            "성남런페스티벌조직위"
+        ],
+        "phone": "070-8843-0302",
+        "event_id": "42058",
+        "homepage": "http://www.snrun.co.kr",
+        "email": "runner_king@naver.com",
+        "representative": "김낙종",
+        "start_time": "08:00",
+        "region": "경기",
+        "venue_detail": "탄천종합운동장",
+        "registration_period": "2027년1월24일~2027년2월15일",
+        "description": "성남 런 페스티벌은 러닝을 통해 건강한 에너지를 나누고,사람과 도시를 연결하는 도심형 러닝 페스티벌입니다.성남의 대표적인 자연 공간인 탄천을 배경으로,도심의 활력과 자연의 여유를 동시에 경험할 수 있는 특별한 러닝 축제를 선보입니다.5km와 10km 두 가지 코스로 운영되며,러닝 입문자부터 기록에 도전하는 숙련된 러너까지자신의 목표와 페이스에 맞춰 참가할 수 있습니다.우리는 단순히 빠르게 달리는 것보다함께 달리는 즐거움을 중요하게 생각합니다.서로를 응원하며 달리는 순간, 결승선을 통과하는 성취감,그리고 완주 후에도 오래 기억될 추억까지.성남 런 페스티벌은 러닝을 사랑하는 모든 사람이 함께 만드는 축제입니다."
     },
     {
         "year": "2027",
@@ -1969,6 +2153,32 @@
         "latitude": 35.1896073,
         "longitude": 129.2158576,
         "map_address": "부산광역시 기장군 기장읍 동부산관광9로 22"
+    },
+    {
+        "year": "2027",
+        "date": "4/23",
+        "month": 4,
+        "day": 23,
+        "day_of_week": "금",
+        "event_name": "제18회 성지순례222 울트라마라톤",
+        "tags": [
+            "222K",
+            "103K"
+        ],
+        "location": "명동대성당 가톨릭회관",
+        "organizer": [
+            "가톨릭마라톤동호회"
+        ],
+        "phone": "010-2929-3955",
+        "event_id": "42054",
+        "homepage": "http://cprun222k.com",
+        "email": "cprun222k@naver.com",
+        "representative": "이정식",
+        "start_time": "20:00",
+        "region": "서울",
+        "venue_detail": "명동대성당 가톨릭회관",
+        "registration_period": "2027년1월10일~2027년3월31일",
+        "description": "한국천주교가 시작된 지 222주년이 되는 해를 기념하여 매년 사순시기부터 성모성월에 이르기는 기간중에 하느님의 종 124위와 증거자 최양업 토마스 사제를 비롯한 한국의 순교선조들의 시복시성을 위한 기도운동과 거리선교를 겸한 신앙활동의 일환으로 한강 -한남정맥 성지14개 처소를 무박3일간 달리면서 순례하는 222㎞ 울트라 마라톤 대회입니다."
     },
     {
         "year": "2027",
@@ -2394,6 +2604,32 @@
         "latitude": 35.1841196,
         "longitude": 129.0466939,
         "map_address": "부산광역시 부산진구 성지곡로 15"
+    },
+    {
+        "year": "2027",
+        "date": "6/12",
+        "month": 6,
+        "day": 12,
+        "day_of_week": "토",
+        "event_name": "2027 제24회 빛고을울트라마라톤",
+        "tags": [
+            "100km",
+            "50km"
+        ],
+        "location": "전남광주통합특별시청 야외광장",
+        "organizer": [
+            "빛고을울트라조직위원회"
+        ],
+        "phone": "010-6804-6006",
+        "event_id": "42061",
+        "homepage": "http://gj100k.org",
+        "email": "z99@hanmail.net",
+        "representative": "위형준",
+        "start_time": "17:00",
+        "region": "광주",
+        "venue_detail": "전남광주통합특별시청 야외광장",
+        "registration_period": "2027년1월1일~2027년5월12일",
+        "description": "새로운 코스에 모십니다많은 참가 바랍니다"
     },
     {
         "year": "2027",

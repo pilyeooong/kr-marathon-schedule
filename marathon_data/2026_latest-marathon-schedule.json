@@ -5115,6 +5115,33 @@
         "month": 5,
         "day": 9,
         "day_of_week": "토",
+        "event_name": "2027 무의도구석구석 국제트레일런",
+        "tags": [
+            "트레일런 12km",
+            "트레일런 25km"
+        ],
+        "location": "하나개해수욕장",
+        "organizer": [
+            "서울신문",
+            "영종구철인3종협 외"
+        ],
+        "phone": "070-7719-5788",
+        "event_id": "42063",
+        "homepage": "http://cafe.naver.com/matrailrun",
+        "email": "happyworks@naver.com",
+        "representative": "이철호",
+        "start_time": "07:00",
+        "region": "경기",
+        "venue_detail": "하나개해수욕장",
+        "registration_period": "2026년12월22일~2027년4월9일",
+        "description": "영종도 바로 옆 무의도, 아름다운 무의도로 트레일런 하러 오세요~ITRA, UTMB 인증대회입니다."
+    },
+    {
+        "year": "2026",
+        "date": "5/9",
+        "month": 5,
+        "day": 9,
+        "day_of_week": "토",
         "event_name": "제23회 전기사랑마라톤",
         "tags": [
             "10km",
