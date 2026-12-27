@@ -17956,32 +17956,6 @@
     },
     {
         "year": "2026",
-        "date": "12/27",
-        "month": 12,
-        "day": 27,
-        "day_of_week": "일",
-        "event_name": "경주 통포트레일",
-        "tags": [
-            "18km",
-            "10km"
-        ],
-        "location": "경주남산 통일전주차장",
-        "organizer": [
-            "명품트레일런"
-        ],
-        "phone": "010-3526-9120",
-        "event_id": "41787",
-        "homepage": "http://www.mtrailrun.kr/",
-        "email": "navido@gmail.com",
-        "representative": "이태재",
-        "start_time": "09:00",
-        "region": "경기",
-        "venue_detail": "경주남산 통일전주차장",
-        "registration_period": "2026년8월29일~2026년12월26일",
-        "description": "경주의 남산천불 천탑의 서기가 어려 있는곳통일전에서 출발해 금오산 경유 포석정까지 임도를 왕복하는 코스입니다"
-    },
-    {
-        "year": "2026",
         "date": "12/28",
         "month": 12,
         "day": 28,
@@ -18828,6 +18802,32 @@
     },
     {
         "year": "2027",
+        "date": "2/28",
+        "month": 2,
+        "day": 28,
+        "day_of_week": "일",
+        "event_name": "부산 회동호트레일",
+        "tags": [
+            "20km",
+            "12km"
+        ],
+        "location": "선한청지기교회앞 소공원",
+        "organizer": [
+            "명품트레일런"
+        ],
+        "phone": "010-3526-9120",
+        "event_id": "41787",
+        "homepage": "http://www.mtrailrun.kr/",
+        "email": "navido@gmail.com",
+        "representative": "이태재",
+        "start_time": "08:00",
+        "region": "부산",
+        "venue_detail": "선한청지기교회앞 소공원",
+        "registration_period": "2026년12월17일~2027년2월28일",
+        "description": "부산의 수원지 회동저수지를 한바퀴도는 멋진 코스입니다"
+    },
+    {
+        "year": "2027",
         "date": "3/1",
         "month": 3,
         "day": 1,
@@ -18921,7 +18921,8 @@
         "tags": [
             "하프",
             "10km",
-            "5km"
+            "5km",
+            "32 km"
         ],
         "location": "신정교 하부 영롱이 억새구장",
         "organizer": [
@@ -19615,7 +19616,7 @@
         "month": 4,
         "day": 3,
         "day_of_week": "토",
-        "event_name": "2027 제2회 영암벚꽃전국마라톤대회",
+        "event_name": "제2회 영암벚꽃전국마라톤대회",
         "tags": [
             "10km",
             "5km"
