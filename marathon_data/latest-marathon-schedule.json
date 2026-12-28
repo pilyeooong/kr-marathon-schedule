@@ -19675,12 +19675,12 @@
         "event_name": "버닝런 2027",
         "tags": [
             "10km",
-            "5km",
-            "7km"
+            "7km",
+            "5km"
         ],
         "location": "한강공원 여의도 너른들판",
         "organizer": [
-            "(주)비즈한국"
+            "비즈한국(일요신문사)"
         ],
         "phone": "070-7706-1011",
         "event_id": "42013",
@@ -19747,7 +19747,7 @@
         "start_time": "08:30",
         "region": "경남",
         "venue_detail": "국립창원대학교 일원",
-        "registration_period": "2027년1월11일~2027년2월12일",
+        "registration_period": "2027년1월25일~2027년2월25일",
         "description": "국립창원대학교와 MBC경남이 함께하는 제3회 벚꽃마라톤 대회에 많은 관심과 참여 바랍니다."
     },
     {
@@ -20733,7 +20733,7 @@
         "month": 8,
         "day": 15,
         "day_of_week": "일",
-        "event_name": "제40회UTMBINDEX/ITRA 지리산트레킹",
+        "event_name": "제40회UTMBINDEX/ITRA지리산트레킹",
         "tags": [
             "48km",
             "40km",
