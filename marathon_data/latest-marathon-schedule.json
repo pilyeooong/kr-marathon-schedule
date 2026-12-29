@@ -18188,31 +18188,6 @@
         "month": 1,
         "day": 23,
         "day_of_week": "토",
-        "event_name": "2027 똥바람 알통구보대회",
-        "tags": [
-            "6.32km"
-        ],
-        "location": "철원군 승일공원 일원",
-        "organizer": [
-            "(재)철원문화재단"
-        ],
-        "phone": "031-821-9902",
-        "event_id": "42064",
-        "homepage": "http://winterrun.co.kr",
-        "email": "없음",
-        "representative": "이관수",
-        "start_time": ":",
-        "region": "강원",
-        "venue_detail": "철원군 승일공원 일원",
-        "registration_period": "2026년12월24일~2027년1월15일",
-        "description": "2027년 겨울을 맞이해 2027 철원 똥바람 알통구보대회를 개최합니다접수는 2026년 12월 24일 오전 10시부터 시작됩니다많은 참여바랍니다감사합니다"
-    },
-    {
-        "year": "2027",
-        "date": "1/23",
-        "month": 1,
-        "day": 23,
-        "day_of_week": "토",
         "event_name": "2027 북극곰 마라톤",
         "tags": [
             "하프",
@@ -18265,6 +18240,31 @@
         "latitude": 37.1339479,
         "longitude": 129.0059293,
         "map_address": "강원특별자치도 태백시 태백로 1485"
+    },
+    {
+        "year": "2027",
+        "date": "1/30",
+        "month": 1,
+        "day": 30,
+        "day_of_week": "토",
+        "event_name": "2027 똥바람 알통구보대회",
+        "tags": [
+            "6.32km"
+        ],
+        "location": "철원군 승일공원 일원",
+        "organizer": [
+            "(재)철원문화재단"
+        ],
+        "phone": "031-821-9902",
+        "event_id": "42064",
+        "homepage": "http://winterrun.co.kr",
+        "email": "없음",
+        "representative": "이관수",
+        "start_time": ":",
+        "region": "강원",
+        "venue_detail": "철원군 승일공원 일원",
+        "registration_period": "2026년12월24일~2027년1월15일",
+        "description": "2027년 겨울을 맞이해 2027 철원 똥바람 알통구보대회를 개최합니다접수는 2026년 12월 24일 오전 10시부터 시작됩니다많은 참여바랍니다감사합니다"
     },
     {
         "year": "2027",
