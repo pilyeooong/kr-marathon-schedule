@@ -1455,6 +1455,34 @@
         "month": 3,
         "day": 27,
         "day_of_week": "토",
+        "event_name": "2027 봄바람 유러닝페스타",
+        "tags": [
+            "10km",
+            "5km",
+            "4인1조단체전",
+            "커플런"
+        ],
+        "location": "경기도 남양주시 도농체육공원",
+        "organizer": [
+            "유러닝페스타 운영위원회"
+        ],
+        "phone": "010-8017-1833",
+        "event_id": "42073",
+        "homepage": "http://urfesta.com/2027/",
+        "email": "urfesta@naver.com",
+        "representative": "정운채",
+        "start_time": "09:00",
+        "region": "경기",
+        "venue_detail": "경기도 남양주시 도농체육공원",
+        "registration_period": "2026년12월28일~2027년2월26일",
+        "description": "2027년 봄바람 유러닝페스타가 다시 돌아옵니다.많은 관심부탁드립니다^^"
+    },
+    {
+        "year": "2027",
+        "date": "3/27",
+        "month": 3,
+        "day": 27,
+        "day_of_week": "토",
         "event_name": "제12회 김대중 평화 마라톤",
         "tags": [
             "하프",
@@ -2015,6 +2043,33 @@
     },
     {
         "year": "2027",
+        "date": "4/11",
+        "month": 4,
+        "day": 11,
+        "day_of_week": "일",
+        "event_name": "제20회 영남일보 국제 하프마라톤",
+        "tags": [
+            "하프",
+            "10km",
+            "5km"
+        ],
+        "location": "대구스타디움",
+        "organizer": [
+            "영남일보"
+        ],
+        "phone": "00-1600-3949",
+        "event_id": "42070",
+        "homepage": "http://ynmarathon.kr",
+        "email": "m2569109@naver.com",
+        "representative": "사무국",
+        "start_time": "08:00",
+        "region": "대구",
+        "venue_detail": "대구스타디움",
+        "registration_period": "2027년1월20일~2027년2월26일",
+        "description": "제20회 영남일보 국제 하프마라톤대회많은 참여 부탁 드립니다.선착순 10,000명 조기 마감 될수 있습니다.접수일정은 변경될수 있습니다."
+    },
+    {
+        "year": "2027",
         "date": "4/17",
         "month": 4,
         "day": 17,
@@ -2065,6 +2120,33 @@
         "venue_detail": "수서역7번출구",
         "registration_period": "2026년10월15일~2027년3월31일",
         "description": "자연 그대로 산과 들을 거침없이 달리며 산불예방을 합니다.대통령 표창 기념으로 하며 청계산과 형제봉 검단산만 고도가 좀 있고 거의 야산입니다."
+    },
+    {
+        "year": "2027",
+        "date": "4/17",
+        "month": 4,
+        "day": 17,
+        "day_of_week": "토",
+        "event_name": "제4회 아산신정호 트레일",
+        "tags": [
+            "100km",
+            "45km",
+            "25km"
+        ],
+        "location": "아산신정호 국민관광지",
+        "organizer": [
+            "아산신정호트레일런조직위"
+        ],
+        "phone": "010-2412-5294",
+        "event_id": "42068",
+        "homepage": "http://astrail.kr",
+        "email": "doldal2@hanmail.net",
+        "representative": "김현준",
+        "start_time": "10",
+        "region": "충남",
+        "venue_detail": "아산신정호 국민관광지",
+        "registration_period": "2026년12월21일~2027년3월31일",
+        "description": "신정호를 출발하여 광덕산까지 임도 및 등산로를 왕복합니다.45킬로는 셔틀버스로 넋티고개까지 이동하여 신정호로 달립니다.25킬로는 각흘고개에서 출발하여 신정호로 골인합니다."
     },
     {
         "year": "2027",
@@ -2272,6 +2354,33 @@
         "month": 4,
         "day": 25,
         "day_of_week": "일",
+        "event_name": "2027 제1회 안동낙동강마라톤",
+        "tags": [
+            "하프",
+            "10km",
+            "5km"
+        ],
+        "location": "안동 탈춤공원",
+        "organizer": [
+            "안동시육상연맹"
+        ],
+        "phone": "00-1600-3949",
+        "event_id": "42071",
+        "homepage": "http://andong.dnk.kr",
+        "email": "m2569109@naver.com",
+        "representative": "사무국",
+        "start_time": "08:00",
+        "region": "경북",
+        "venue_detail": "안동 탈춤공원",
+        "registration_period": "2027년1월27일~2027년3월5일",
+        "description": "2027 제1회 안동낙동강마라톤대회많은 참여 부탁 드립니다.접수 일정은 변경될수 있습니다."
+    },
+    {
+        "year": "2027",
+        "date": "4/25",
+        "month": 4,
+        "day": 25,
+        "day_of_week": "일",
         "event_name": "제25회 울산커플마라톤",
         "tags": [
             "10km",
@@ -2373,6 +2482,58 @@
         "venue_detail": "대전광역시 서구 둔산대로117",
         "registration_period": "2026년12월22일~2027년4월16일",
         "description": "본 대회는 대전지역의 유일한 울트라대회로서 20회 연속적으로 개최되고 있으며 주자들의 안전을 위하여 주로 대부분이 천변 산책로길로 되어 있으며 대전 도심속의 자연을 만끽할 수 있는 대회입니다.올해도 주자분들을 위해 최선의 노력을 다 하겠습니다...."
+    },
+    {
+        "year": "2027",
+        "date": "5/8",
+        "month": 5,
+        "day": 8,
+        "day_of_week": "토",
+        "event_name": "대전 디트레일레이스 스프링 인 대덕",
+        "tags": [
+            "10km",
+            "50K",
+            "28K"
+        ],
+        "location": "대덕구 장동 계족산 황토길입구",
+        "organizer": [
+            "사단법인 대전산악연맹"
+        ],
+        "phone": "042-544-3809",
+        "event_id": "42069",
+        "homepage": "http://dtrail.co.kr",
+        "email": "dtrailrun@gmail.com",
+        "representative": "전세환",
+        "start_time": "6:00",
+        "region": "대전",
+        "venue_detail": "대덕구 장동 계족산 황토길입구",
+        "registration_period": "2027년1월1일~2027년3월31일",
+        "description": "2027년 동서트레일 개통에 맞춰 대덕구 계족산 일원에서 동서트레일을 달리는 첫 산트레일러닝 대회UTMB index, ITRA Point"
+    },
+    {
+        "year": "2027",
+        "date": "5/15",
+        "month": 5,
+        "day": 15,
+        "day_of_week": "토",
+        "event_name": "FAAB 한강 브릿지런",
+        "tags": [
+            "65km"
+        ],
+        "location": "구리 한강 시민공원",
+        "organizer": [
+            "파브코리아"
+        ],
+        "phone": "010-3526-9120",
+        "event_id": "42079",
+        "homepage": "http://www.mtrailrun.kr/",
+        "email": "navido@gmail.com",
+        "representative": "김준형",
+        "start_time": "08:00",
+        "region": "서울",
+        "venue_detail": "구리 한강 시민공원",
+        "registration_period": "2026년12월30일~2027년5월14일",
+        "description": "서울 한강을 가로 지르는 다리 전부를 두다리로 뛰어 건너는 특별한 경험!!대한민국의 대동맥 한강 위에 수많은 사연을 품고 서 있는 대교들,푸른 강물을 굽이 굽이 안고 뻗은 강변 주로, 하루 종일 '계절의 여왕' 5월의 정취를 마음껏 즐기며 달려 봅시다.새처럼 자유롭게 Free As A Bird, FAAB와 명품트레일런이 함께하는 서울 한강다리 20개 완주대회에 러너들을 초대합니다."
     },
     {
         "year": "2027",
@@ -2833,6 +2994,62 @@
         "latitude": 36.772703,
         "longitude": 126.9840748,
         "map_address": "충남 아산시 신정로 616"
+    },
+    {
+        "year": "2027",
+        "date": "9/26",
+        "month": 9,
+        "day": 26,
+        "day_of_week": "일",
+        "event_name": "제20회 가평자라섬 전국 마라톤",
+        "tags": [
+            "하프",
+            "10km",
+            "5km"
+        ],
+        "location": "가평자라섬 행사장",
+        "organizer": [
+            "가평군체육회",
+            "세계일보"
+        ],
+        "phone": "02-2467-4488",
+        "event_id": "42078",
+        "homepage": "http://gprun.com/",
+        "email": "yck0423@hanmail.net",
+        "representative": "윤찬기",
+        "start_time": "08:30",
+        "region": "경기",
+        "venue_detail": "가평자라섬 행사장",
+        "registration_period": "2027년3월8일~2027년5월31일",
+        "description": "청청지역 가평군에서 제20회 기념으로 열리는 자라섬마라톤대회에 마라톤가족여러분을 초대합니다"
+    },
+    {
+        "year": "2027",
+        "date": "10/9",
+        "month": 10,
+        "day": 9,
+        "day_of_week": "토",
+        "event_name": "이봉주 보스턴제패기념 제27회 홍성마라톤",
+        "tags": [
+            "하프",
+            "10km",
+            "5km",
+            "10km커플런"
+        ],
+        "location": "홍주 종합경기장",
+        "organizer": [
+            "홍성군체육회"
+        ],
+        "phone": "02-2467-4488",
+        "event_id": "42076",
+        "homepage": "http://amarunhs.com",
+        "email": "yck0423@hanmail.net",
+        "representative": "윤찬기",
+        "start_time": "08:00",
+        "region": "충남",
+        "venue_detail": "홍주 종합경기장",
+        "registration_period": "2027년3월2일~2027년4월13일",
+        "description": "-국민마라토너 이봉주 선수의 출신(학교)의 홍성군에서 이봉주선수와 함께합니다"
     },
     {
         "year": "2027",
