@@ -19194,8 +19194,8 @@
         "start_time": "09:00",
         "region": "경북",
         "venue_detail": "성주별고을운동장",
-        "registration_period": "2026년12월28일~2026년12월30일",
-        "description": "2027성주참외전국마라톤대회*코스 및 참가신청 추후 안내 예정이오니 홈페이지 참고 바랍니다.",
+        "registration_period": "2026년12월28일~2026년12월31일",
+        "description": "2027성주참외전국마라톤대회* 마라톤 접수 일정 안내12/28 하프개인12/29 10km개인12/30 5km개인 , 단체12/31 하프, 10km 추가모집",
         "latitude": 35.9130123,
         "longitude": 128.2567841,
         "map_address": "경상북도 성주군 성주읍 참별로 2530"
@@ -19755,6 +19755,34 @@
         "month": 4,
         "day": 4,
         "day_of_week": "일",
+        "event_name": "2027 MBN 상주 벚꽃 마라톤",
+        "tags": [
+            "하프",
+            "10km",
+            "5km"
+        ],
+        "location": "상주시민운동장",
+        "organizer": [
+            "JCI 상주청년회의소",
+            "SRC 상주러닝크루"
+        ],
+        "phone": "02-6052-0221",
+        "event_id": "42081",
+        "homepage": "http://marathon-mbnsj.com",
+        "email": "mbn.marathon@gmail.com",
+        "representative": "이용탁",
+        "start_time": "07:30",
+        "region": "경북",
+        "venue_detail": "상주시민운동장",
+        "registration_period": "2027년1월4일~2027년1월31일",
+        "description": "상주 도심을 가로지르는 최초의 코스"
+    },
+    {
+        "year": "2027",
+        "date": "4/4",
+        "month": 4,
+        "day": 4,
+        "day_of_week": "일",
         "event_name": "2027 영주소백산마라톤",
         "tags": [
             "풀",
@@ -20082,7 +20110,7 @@
         "month": 4,
         "day": 17,
         "day_of_week": "토",
-        "event_name": "제4회 아산신정호 트레일",
+        "event_name": "제4회 아산신정호 울트라 트레일런",
         "tags": [
             "100km",
             "45km",
@@ -20393,6 +20421,32 @@
         "month": 5,
         "day": 2,
         "day_of_week": "일",
+        "event_name": "2027 나눔 레이스 인 고양",
+        "tags": [
+            "하프",
+            "10km"
+        ],
+        "location": "고양종합운동장(예정)",
+        "organizer": [
+            "나눔레이스조직위"
+        ],
+        "phone": "02-2135-1297",
+        "event_id": "42080",
+        "homepage": "http://k-player.or.kr/goyang2027",
+        "email": " office@nanumrun.or.kr",
+        "representative": "위길숙",
+        "start_time": "08:00",
+        "region": "경기",
+        "venue_detail": "고양종합운동장(예정)",
+        "registration_period": "2026년12월30일~2027년1월30일",
+        "description": "2026나눔레이스 인 용인에 이어 2027나눔레이스 인 고양에서 개최됩니다."
+    },
+    {
+        "year": "2027",
+        "date": "5/2",
+        "month": 5,
+        "day": 2,
+        "day_of_week": "일",
         "event_name": "제5회 덕유산 육십령 구천동종주",
         "tags": [
             "33km"
@@ -20473,7 +20527,8 @@
         "day_of_week": "토",
         "event_name": "FAAB 한강 브릿지런",
         "tags": [
-            "65km"
+            "65km",
+            "15km"
         ],
         "location": "구리 한강 시민공원",
         "organizer": [
