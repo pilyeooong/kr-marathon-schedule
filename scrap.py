@@ -203,6 +203,22 @@ def load_last_year(data):
     return [e for e in events if e.get("event_id") not in ids]
 
 
+def lost_most(path, events):
+    """이번 수집이 저장된 연도별 파일보다 대회나 상세 정보가 절반 넘게 줄었으면 True.
+
+    목록이나 상세 페이지를 거의 못 읽은 날의 결과가 지난해 자료로 굳는 일을 막는다.
+    """
+    try:
+        with open(path, encoding="utf-8") as file:
+            saved = json.load(file)
+    except (OSError, ValueError):
+        return False
+    return any(
+        sum(map(has, events)) * 2 < sum(map(has, saved))
+        for has in (lambda e: True, lambda e: bool(e.get("region")))
+    )
+
+
 def save_json(data, last_year_data):
     """전체 파일에는 지난해 대회까지, 연도별 파일에는 이번에 수집한 대회만 쓴다."""
     everything = last_year_data + data
@@ -234,6 +250,9 @@ def save_json(data, last_year_data):
 
     for year, year_data in year_groups.items():
         year_filepath = os.path.join(save_folder, f"{year}_latest-marathon-schedule.json")
+        if lost_most(year_filepath, year_data):
+            warn(f"{year}년 수집이 저장된 자료보다 절반 넘게 줄어 연도별 파일은 그대로 둠")
+            continue
         with open(year_filepath, "w", encoding="utf-8") as f:
             json.dump(year_data, f, ensure_ascii=False, indent=4)
 

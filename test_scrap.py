@@ -65,6 +65,17 @@ class LastYearTest(unittest.TestCase):
         self.assertEqual(self.read("2026"), [("a", "2026"), ("b", "2026")])
         self.assertEqual(self.read(""), [("a", "2026"), ("b", "2026"), ("c", "2027")])
 
+    def test_broken_collection_does_not_replace_year_file(self):
+        ids = ["a", "b", "c"]
+        with mock.patch.object(scrap, "apply_corrections", lambda events: [e.update(region="서울") for e in events]):
+            self.collect(2026, {"2026": ids})
+            _, few = self.collect(2026, {"2026": ["a"]})
+        _, no_detail = self.collect(2026, {"2026": ids})
+        for log in (few, no_detail):
+            self.assertIn("::warning::2026년 수집이 저장된 자료보다 절반 넘게 줄어", log)
+        with open("marathon_data/2026_latest-marathon-schedule.json", encoding="utf-8") as file:
+            self.assertEqual([(e["event_id"], e["region"]) for e in json.load(file)], [(i, "서울") for i in ids])
+
     def test_missing_or_broken_file_only_warns(self):
         for content in (None, "{"):
             if content:
