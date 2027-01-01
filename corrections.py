@@ -85,6 +85,11 @@ CORRECTIONS = {
         "source": "https://www.masanmarathon.or.kr/marathon34/application_info.php",
         "registration_period": ("2026년12월21일~2027년2월28일", None),
     },
+    # 2027 인천k-마라톤 — 공지 "추가접수 안내"(2026-11-13). 11월 14일부터 선착순으로 받고 있고 끝나는 날이 공지에 없다
+    "41970": {
+        "source": "https://k-player.or.kr/incheon2027/community/notice/eac43217-3e77-4224-9027-5ad83db5fdf1",
+        "registration_period": ("2026년12월3일~2026년12월30일", None),
+    },
     # 2027 제11회 포항철강마라톤 — 첫 화면의 "신청기간 추후 안내 예정". 공지가 나오면 고친다
     "41995": {
         "source": "http://phsteelrun.com/home/main.ubs",
