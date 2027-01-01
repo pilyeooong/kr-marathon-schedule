@@ -85,6 +85,11 @@ CORRECTIONS = {
         "source": "https://www.masanmarathon.or.kr/marathon34/application_info.php",
         "registration_period": ("2026년12월21일~2027년2월28일", None),
     },
+    # 2027 제11회 포항철강마라톤 — 첫 화면의 "신청기간 추후 안내 예정". 공지가 나오면 고친다
+    "41995": {
+        "source": "http://phsteelrun.com/home/main.ubs",
+        "registration_period": ("2027년1월4일~2027년1월31일", None),
+    },
     # 2027 통일기원포항마라톤 — 대회요강의 접수 시작과 종료. 2차 신청은 2027년 1월 4일 10시부터
     "41971": {
         "source": "https://www.phrun.co.kr/page/guide",
