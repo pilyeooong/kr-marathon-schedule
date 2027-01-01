@@ -8,8 +8,8 @@
    "courses": [
     "*"
    ],
-   "source": "https://runable.me/competition?search=true&searchTerm=고구려",
-   "checked": "2027-01-01"
+   "source": "https://runable.me/competition",
+   "checked": "2027-01-02"
   },
   {
    "event_id": "41631",
@@ -19,7 +19,7 @@
     "32km"
    ],
    "source": "https://dkrun.co.kr/board/notice/view?idx=3490",
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "event_id": "41992",
@@ -29,7 +29,7 @@
     "50km"
    ],
    "source": "https://gultra100k.kr/shop_view/?idx=4",
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   }
  ]
 }
