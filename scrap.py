@@ -186,7 +186,26 @@ def fetch_detail_data(event_id, headers):
         return {}
 
 
-def save_json(data):
+def load_last_year(data):
+    """지난해 마지막 수집(연도별 파일)을 읽는다. 지난해 목록은 다시 수집하지 않는다.
+
+    올해로 옮겨진 대회처럼 data에 같은 번호가 있으면 data 쪽을 쓴다.
+    """
+    last_year = int(TARGET_YEARS[0]) - 1
+    path = os.path.join("marathon_data", f"{last_year}_latest-marathon-schedule.json")
+    try:
+        with open(path, encoding="utf-8") as file:
+            events = json.load(file)
+    except (OSError, ValueError) as e:
+        warn(f"지난해 자료를 읽지 못해 올해 자료만 저장함: {e}")
+        return []
+    ids = {e.get("event_id") for e in data if e.get("event_id")}
+    return [e for e in events if e.get("event_id") not in ids]
+
+
+def save_json(data, last_year_data):
+    """전체 파일에는 지난해 대회까지, 연도별 파일에는 이번에 수집한 대회만 쓴다."""
+    everything = last_year_data + data
     timestamp = datetime.now().strftime("%Y%m%d%H%M%S")
     filename = f"{timestamp}-marathon-schedule.json"
 
@@ -197,15 +216,18 @@ def save_json(data):
     latest_filepath = os.path.join(save_folder, "latest-marathon-schedule.json")
 
     with open(filepath, "w", encoding="utf-8") as file:
-        json.dump(data, file, ensure_ascii=False, indent=4)
+        json.dump(everything, file, ensure_ascii=False, indent=4)
 
     with open(latest_filepath, "w", encoding="utf-8") as latest_file:
-        json.dump(data, latest_file, ensure_ascii=False, indent=4)
+        json.dump(everything, latest_file, ensure_ascii=False, indent=4)
 
     # 연도별 latest 파일 저장
     year_groups = {}
     for event in data:
         year = event.get("year")
+        # 지난해 파일은 전체 파일의 원본이라 몇 건으로 덮어쓰지 않는다
+        if year not in TARGET_YEARS:
+            continue
         if year not in year_groups:
             year_groups[year] = []
         year_groups[year].append(event)
@@ -268,8 +290,9 @@ def main():
 
     if all_marathon_data:
         all_marathon_data.sort(key=lambda x: (x["year"], x["month"], x["day"]))
-        save_json(all_marathon_data)
-        print(f"총 {len(all_marathon_data)}개 대회 저장 완료")
+        last_year_data = load_last_year(all_marathon_data)
+        save_json(all_marathon_data, last_year_data)
+        print(f"총 {len(all_marathon_data)}개 대회와 지난해 대회 {len(last_year_data)}개 저장 완료")
 
 if __name__ == "__main__":
     main()
