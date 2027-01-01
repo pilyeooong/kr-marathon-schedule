@@ -56,6 +56,14 @@ class CorrectionTest(unittest.TestCase):
         run(event)
         self.assertEqual(event["registration_period"], "2026년12월4일~2027년3월20일")
 
+    def test_none_removes_known_value_only(self):
+        event = race("2026년12월21일~2027년2월28일", event_id="41974")
+        self.assertIn("바로잡음", run(event))
+        self.assertNotIn("registration_period", event)
+        event = race("2027년1월10일~2027년1월20일", event_id="41974")
+        self.assertIn("원문이 바뀌어", run(event))
+        self.assertEqual(event["registration_period"], "2027년1월10일~2027년1월20일")
+
     def test_changed_source_value_wins_and_is_logged(self):
         event = race("2026년12월4일~2027년2월20일", event_id="42020")
         self.assertIn("원문이 바뀌어", run(event))

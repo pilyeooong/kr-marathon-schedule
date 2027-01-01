@@ -1,7 +1,7 @@
 """원문(roadrun.co.kr)에 잘못 적힌 값을 바로잡고, 이상한 접수 기간을 걸러 낸다.
 
 - CORRECTIONS: 주최 측 공지에서 확인한 대회만 (원문 값, 바른 값)으로 적는다.
-  원문 값이 그대로일 때만 바꾼다. 원문이 달라지면 바꾸지 않고 로그로 알린다.
+  바른 값이 None이면 그 값을 뺀다. 원문 값이 그대로일 때만 바꾼다. 원문이 달라지면 바꾸지 않고 로그로 알린다.
 - 그 밖에 앞뒤가 맞지 않는 접수 기간은 짐작으로 고치지 않는다. 로그에 남기고
   registration_period를 뺀다(원문에 접수 기간이 없는 대회와 같은 모양).
 """
@@ -75,6 +75,86 @@ CORRECTIONS = {
         "source": "http://www.koreatrail.net/home/main.php",
         "registration_period": ("2026년10월15일~2027년3월31일", "2026년3월17일~2027년2월28일"),
     },
+    # 제21회 창녕부곡온천마라톤 — 공지 "전 종목 선착순 접수 마감 안내"(2026-12-07). 추가 신청은 받지 않는다
+    "41990": {
+        "source": "https://cngmarathon.co.kr/bbs/board.php?bo_table=notice&wr_id=79",
+        "registration_period": ("2026년12월7일~2027년1월8일", "2026년12월7일~2026년12월7일"),
+    },
+    # 제34회 315마라톤 — 선착순 모집이 끝났지만 끝난 날이 공지에 없어 접수 기간을 뺀다. 추가 모집을 할 수 있다
+    "41974": {
+        "source": "https://www.masanmarathon.or.kr/marathon34/application_info.php",
+        "registration_period": ("2026년12월21일~2027년2월28일", None),
+    },
+    # 2027 통일기원포항마라톤 — 대회요강의 접수 시작과 종료. 2차 신청은 2027년 1월 4일 10시부터
+    "41971": {
+        "source": "https://www.phrun.co.kr/page/guide",
+        "registration_period": ("2026년12월17일~2027년1월31일", "2026년12월17일~2027년2월28일"),
+    },
+    # 2027 부안해변마라톤 — 대회 개요의 "접수기간"
+    "42053": {
+        "source": "http://buan.myrunup.kr/home/main.ubs",
+        "registration_period": ("2026년12월30일~2027년1월31일", "2026년12월30일~2027년2월28일"),
+    },
+    # 대전 디트레일레이스 스프링 인 대덕 — 대회 공지의 "접수 기간"
+    "42069": {
+        "source": "https://dtrail.co.kr/",
+        "registration_period": ("2027년1월1일~2027년3월31일", "2027년1월1일~2027년4월10일"),
+    },
+    # 제4회 마스터즈 하프 마라톤 — 대회 안내의 "접수마감"
+    "42011": {
+        "source": "http://mastershalf.kr/info/",
+        "registration_period": ("2026년12월1일~2027년5월23일", "2026년12월1일~2027년5월16일"),
+    },
+    # 부산 회동호트레일 — 대회요강의 "신청기간"
+    "41787": {
+        "source": "http://www.mtrailrun.kr/run/1000.asp?T=3&wgu=1&wma=340",
+        "registration_period": ("2026년12월17일~2027년2월28일", "2026년12월17일~2027년2월27일"),
+    },
+    # 서울 관악산트레일 — 대회요강의 "신청기간"
+    "41642": {
+        "source": "http://www.mtrailrun.kr/run/1000.asp?T=3&wgu=1&wma=341",
+        "registration_period": ("2026년12월6일~2027년1월16일", "2026년12월6일~2027년3월6일"),
+    },
+    # 서대문독립민주마라톤 — 대회 안내의 "접수 기간"
+    "42051": {
+        "source": "https://sdmrun.com/about",
+        "registration_period": ("2026년12월17일~2027년1월28일", "2026년12월14일~2027년1월28일"),
+    },
+    # 제2회 입춘대길 춘천소양강마라톤 — 대회요강의 "접수기간"
+    "42014": {
+        "source": "https://ccpmarathon.kr/spring/info.html",
+        "registration_period": ("2026년12월3일~2027년2월12일", "2026년12월2일~2027년2월12일"),
+    },
+    # 제11회 산불조심한국 서울마라톤 — 대회요강의 "접수기간"
+    "41963": {
+        "source": "https://www.nobulrun.com/?link=document&doc=20261015221303&asno=20261015221303_9356&csno=BQ1899&pcmb=pc",
+        "registration_period": ("2026년11월8일~2027년1월31일", "2026년11월10일~2027년1월31일"),
+    },
+    # 2027 부산다대포마라톤 — 첫 화면 알림창 "12월 31일(목) 추가접수 모집마감"
+    "41981": {
+        "source": "https://dadaeporun.kr/main.php",
+        "registration_period": ("2026년11월17일~2026년12월20일", "2026년11월17일~2026년12월31일"),
+    },
+    # 제23회 밀양아리랑마라톤 — 참가신청 안내의 "접수기간"
+    "41900": {
+        "source": "http://www.miryangmarathon.com/join/info.php",
+        "registration_period": ("2026년11월2일~2026년12월10일", "2026년11월2일~2026년12월18일"),
+    },
+    # 제26회 합천벚꽃마라톤 — 공지 "전종목 선착순 접수 마감 안내"(2026-12-02)
+    "41980": {
+        "source": "https://hcmrt.or.kr/bbs/board.php?bo_table=notice&wr_id=77",
+        "registration_period": ("2026년12월1일~2026년12월31일", "2026년12월1일~2026년12월2일"),
+    },
+    # 2027 네버스탑 1500K 돌파 팀 마라톤 — 대회 안내 "모집은 12월 30일에 모두 마감"
+    "42027": {
+        "source": "https://comport.kr/sub/NEVERSTOP/about.html",
+        "registration_period": ("2026년12월8일~2026년12월31일", "2026년12월8일~2026년12월30일"),
+    },
+    # 2027 서울마라톤 — 접수 일정 안내의 "본 접수"(풀코스 6월 1~2일, 10km 6월 3일)
+    "41626": {
+        "source": "https://seoul-marathon.com/90",
+        "registration_period": ("2026년6월8일~2026년6월18일", "2026년6월1일~2026년6월3일"),
+    },
     # 3·1절 108주년 기념 마라톤 — 국립인천대학교 송도캠퍼스
     "42066": {
         "source": "https://31day.co.kr/info/rally",
@@ -147,7 +227,10 @@ def apply_corrections(events):
                 continue
             wrong, right = pair
             if event[field] == wrong:
-                event[field] = right
+                if right is None:
+                    del event[field]
+                else:
+                    event[field] = right
                 print(f"바로잡음: {label} {field} {wrong} → {right}")
             elif event[field] != right:
                 warn(f"원문이 바뀌어 바로잡지 않음, 다시 확인 필요: {label} {field} {event[field]} ({fix['source']})")
