@@ -162,6 +162,41 @@ CORRECTIONS = {
         "source": "https://comport.kr/sub/NEVERSTOP/about.html",
         "registration_period": ("2026년12월8일~2026년12월31일", "2026년12월8일~2026년12월30일"),
     },
+    # 2027 전마협 청주 무심천 투데이 마라톤 — 필독 공지 "12/30(수) 1차 신청접수 마감"
+    "41878": {
+        "source": "https://mara1080.com/event/b1aef378-cf4a-43b9-b2fd-a2d1ae33bc15/notices/notice/db235f97-be75-4b71-8aa3-2a78fb852ed6",
+        "registration_period": ("2026년9월17일~2026년12월31일", "2026년9월17일~2026년12월30일"),
+    },
+    # 2027 성남 런 페스티벌 — 공지 "참가 접수 및 결제 금지 안내": 개최일 미정, 1월 중 접수를 열 예정
+    "42058": {
+        "source": "https://snrun.co.kr/notice/?bmode=view&idx=177319655&t=board",
+        "registration_period": ("2027년1월20일~2027년2월22일", None),
+    },
+    # 국립창원대&MBC경남 제3회 벚꽃마라톤 — 대회요강의 접수기간 "2027년 1월중"(첫 화면은 "공개 예정")
+    "42062": {
+        "source": "https://run.cwnu.ac.kr/site/cwnurun",
+        "registration_period": ("2027년1월25일~2027년2월25일", None),
+    },
+    # 희망드림 제24회 새벽강변 국제마라톤 — 첫 화면 "출발: 오전 7시 30분"
+    "41968": {
+        "source": "https://amarunsb.com/main",
+        "start_time": ("08:00", "07:30"),
+    },
+    # 2027 경기수원국제하프마라톤 — 대회 개요 "07:30 출발 (06:30 집결)"
+    "41983": {
+        "source": "https://ggimarathon.com/ggimarathon/",
+        "start_time": ("7", "07:30"),
+    },
+    # 2027 동계훈련마라톤대회 — 대회요강 "오전 9시 30분 출발"
+    "41987": {
+        "source": "https://kihogprun.co.kr/info/rally",
+        "start_time": ("9", "09:30"),
+    },
+    # 제23회 영덕해변전국마라톤 — 대회요강의 행사시간 "08:30 하프출발"
+    "42024": {
+        "source": "http://www.runmp.kr/s1p1",
+        "start_time": ("008", "08:30"),
+    },
     # 2027 서울마라톤 — 접수 일정 안내의 "본 접수"(풀코스 6월 1~2일, 10km 6월 3일)
     "41626": {
         "source": "https://seoul-marathon.com/90",
