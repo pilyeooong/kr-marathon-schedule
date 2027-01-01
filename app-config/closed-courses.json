@@ -2,6 +2,16 @@
  "version": 1,
  "closed": [
   {
+   "event_id": "42035",
+   "event_name": "2027 고구려마라톤",
+   "date": "2027-02-21",
+   "courses": [
+    "*"
+   ],
+   "source": "https://runable.me/competition?search=true&searchTerm=고구려",
+   "checked": "2027-01-01"
+  },
+  {
    "event_id": "41631",
    "event_name": "희망드림 제24회 동계 국제마라톤대회",
    "date": "2027-02-27",
