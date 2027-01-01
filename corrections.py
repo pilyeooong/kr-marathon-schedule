@@ -144,6 +144,8 @@ CORRECTIONS = {
     "41981": {
         "source": "https://dadaeporun.kr/main.php",
         "registration_period": ("2026년11월17일~2026년12월20일", "2026년11월17일~2026년12월31일"),
+        # 공지 "출발 시간 변경 안내": https://dadaeporun.kr/bbs/board.php?bo_table=id_noticeNew2027&wr_id=15
+        "start_time": ("08:00", "07:30"),
     },
     # 제23회 밀양아리랑마라톤 — 참가신청 안내의 "접수기간"
     "41900": {
