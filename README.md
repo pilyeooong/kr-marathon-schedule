@@ -24,6 +24,15 @@ python scrap.py --no-detail  # 목록 페이지만 수집(빠름)
 
 `.github/workflows/scrape.yml`이 매일 정기 실행(`cron: '0 1 * * *'`, UTC)과 수동 실행(`workflow_dispatch`)으로 `python scrap.py`를 돌리고, `marathon_data/`가 바뀌었으면 커밋·push합니다.
 
+## 값 바로잡기
+
+원문에 잘못 적힌 값은 저장하기 전에 `corrections.py`에서 고칩니다.
+
+- 주최 측 공지에서 확인한 대회는 `CORRECTIONS`에 원문 값, 바른 값, 근거 주소를 적습니다. 원문 값이 그대로일 때만 바꾸고, 원문이 달라지면 원문을 따르면서 경고를 남깁니다.
+- 접수 기간에 없는 날짜가 있거나, 마감이 접수 시작보다 빠르거나, 접수 시작이나 마감이 대회 날보다 늦으면 `registration_period`를 빼고 경고를 남깁니다. 날짜를 짐작해서 고치지 않습니다.
+
+경고는 GitHub Actions 실행 화면에 모입니다. 시험은 `python -m unittest`로 돌립니다.
+
 ## 데이터 형식
 
 대회 하나의 예(상세 수집 포함):
@@ -55,7 +64,7 @@ python scrap.py --no-detail  # 목록 페이지만 수집(빠름)
 }
 ```
 
-`--no-detail`로 실행하면 목록 페이지에서 얻는 `year`~`event_id`·`homepage`·`email`만 들어갑니다. `event_id`·`homepage`·`email`과 상세 필드(`representative`부터 `map_address`까지)는 원문에 값이 없으면 빠질 수 있습니다.
+`--no-detail`로 실행하면 목록 페이지에서 얻는 `year`~`event_id`·`homepage`·`email`만 들어갑니다. `event_id`·`homepage`·`email`과 상세 필드(`representative`부터 `map_address`까지)는 원문에 값이 없으면 빠질 수 있습니다. `registration_period`는 앞뒤가 맞지 않을 때도 빠집니다.
 
 ## 데이터 주소
 
