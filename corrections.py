@@ -10,9 +10,9 @@ import re
 from datetime import date
 
 CORRECTIONS = {
-    # 2027 아산희망나눔 마라톤 — 대회요강 "접수 기간"
+    # 2027 아산희망나눔 마라톤 — 참가비안내 "접수 기간"
     "42020": {
-        "source": "https://asanhope2027.imweb.me/",
+        "source": "https://asanhope2027.imweb.me/#race/fee",
         "registration_period": ("2026년12월4일~2026년3월20일", "2026년12월4일~2027년3월20일"),
     },
     # 2027 금산 인삼 웰빙 마라톤대회 — 주최 측 대회 목록의 접수 남은 날짜와 대회 정보의 registDeadline
@@ -34,6 +34,46 @@ CORRECTIONS = {
     "41964": {
         "source": "http://www.koreatrail.net/home/main.php",
         "registration_period": ("2026년11월8일~2027년4월31일", "2026년5월25일~2027년4월30일"),
+    },
+    # 2027 머니투데이방송 삼일절 마라톤 — 공지 "12/8(화) 1차 신청접수 마감". 1월 중순 뒤 2차 접수가 열릴 수 있다
+    "41901": {
+        "source": "https://mara1080.com/event/83acaaf1-1e30-411a-ac71-5e909ba1f7d9/notices/notice/8b339945-685b-4620-bae9-4af7906616e4",
+        "registration_period": ("2026년10월6일~2027년3월1일", "2026년10월6일~2026년12월8일"),
+    },
+    # 2027 평창 대관령 알몸마라톤 — 공지 "최종마감일은 2027.01.11(월)"
+    "41985": {
+        "source": "https://mara1080.com/event/d243ad5f-f193-4e72-9c7e-c46969437cf8/notices/notice/b510d565-7a0c-46d1-b7e2-6839d3e0d5ac",
+        "registration_period": ("2026년11월19일~2027년1월31일", "2026년11월19일~2027년1월11일"),
+    },
+    # 2027 전마협 새해맞이 무료초청10k 런 — 대회 정보의 registDeadline
+    "42067": {
+        "source": "https://user-api.mara1080.com/api/v1/public/event/a78b48b3-2703-4fda-bdc7-5598f5154fc5",
+        "registration_period": ("2026년12월23일~2027년1월10일", "2026년12월23일~2027년1월7일"),
+    },
+    # 2027 전마협 청주 무심천 노을 마라톤 — 위와 같음
+    "41988": {
+        "source": "https://user-api.mara1080.com/api/v1/public/event/b8949d3b-ed3e-4cc5-86d1-49f7e1b02546",
+        "registration_period": ("2026년11월20일~2027년2월20일", "2026년11월20일~2027년1월31일"),
+    },
+    # 제28회 이천 도자기 마라톤 — 위와 같음
+    "41986": {
+        "source": "https://user-api.mara1080.com/api/v1/public/event/2b3a03c4-4fc6-4d34-8a33-2449fafcaa23",
+        "registration_period": ("2026년11월23일~2027년3월14일", "2026년11월23일~2027년2월28일"),
+    },
+    # 2027 무안 해안 노을길 걷기 및 마라톤 — 위와 같음
+    "42050": {
+        "source": "https://user-api.mara1080.com/api/v1/public/event/8f263431-f721-425d-b16a-e20727c3e11e",
+        "registration_period": ("2026년12월16일~2027년3월31일", "2026년12월16일~2027년3월1일"),
+    },
+    # 제15회 산불예방 남산 우정마라톤 — 대회 일정의 "접수기간"
+    "42002": {
+        "source": "http://www.koreatrail.net/home/main.php",
+        "registration_period": ("2026년11월29일~2027년2월14일", "2026년3월22일~2027년3월10일"),
+    },
+    # 제6회 산악울트라 — 위와 같음
+    "41930": {
+        "source": "http://www.koreatrail.net/home/main.php",
+        "registration_period": ("2026년10월15일~2027년3월31일", "2026년3월17일~2027년2월28일"),
     },
     # 3·1절 108주년 기념 마라톤 — 국립인천대학교 송도캠퍼스
     "42066": {

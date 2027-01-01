@@ -7,7 +7,7 @@ import argparse
 from bs4 import BeautifulSoup
 from datetime import datetime
 
-from corrections import apply_corrections, misfiled_ids, misfiled_years
+from corrections import apply_corrections, misfiled_ids, misfiled_years, warn
 
 # 현재 연도와 다음 연도를 동적으로 수집 (하드코딩 금지 — 연말/연초에 자동 롤오버)
 _CURRENT_YEAR = datetime.now().year
@@ -242,9 +242,14 @@ def main():
 
     # 지난해 목록에 잘못 실린 올해 대회는 그 대회만 가져온다
     for year in misfiled_years(TARGET_YEARS):
-        table = parse_table(fetch_html(url, year))
-        ids = misfiled_ids(year, TARGET_YEARS)
-        found = [e for e in extract_marathon_data(table.find_all("tr"), year) if e.get("event_id") in ids] if table else []
+        ids = misfiled_ids(year, TARGET_YEARS) - {e.get("event_id") for e in all_marathon_data}
+        try:
+            rows = parse_table(fetch_html(url, year)).find_all("tr")
+            found = [e for e in extract_marathon_data(rows, year) if e.get("event_id") in ids]
+        except Exception as e:
+            # 몇 건 때문에 올해 자료 전체를 버리지 않는다
+            warn(f"{year}년 목록에 잘못 실린 대회를 읽지 못함: {e}")
+            continue
         all_marathon_data.extend(found)
         print(f"{year}년 목록에 잘못 실린 대회: {len(found)}개 수집")
 
