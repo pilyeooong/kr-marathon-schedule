@@ -10,14 +10,14 @@ python scrap.py              # 목록 + 대회별 상세 페이지까지 수집
 python scrap.py --no-detail  # 목록 페이지만 수집(빠름)
 ```
 
-올해와 다음 해 대회를 수집합니다(연도는 실행 시점 기준으로 자동으로 정해집니다).
+올해와 다음 해 대회를 수집합니다(연도는 실행 시점 기준으로 자동으로 정해집니다). 지난해 대회는 다시 수집하지 않고, 해가 바뀌기 전 마지막 수집이 남은 `<지난해>_latest-marathon-schedule.json`을 전체 파일에 합칩니다.
 
 ## 출력
 
 `marathon_data/`에 세 종류의 파일을 씁니다.
 
-- `latest-marathon-schedule.json` — 가장 최근 수집 전체(올해 + 다음 해)
-- `<연도>_latest-marathon-schedule.json` — 연도별 최근 수집
+- `latest-marathon-schedule.json` — 지난해 대회 + 가장 최근 수집 전체(올해 + 다음 해)
+- `<연도>_latest-marathon-schedule.json` — 연도별 최근 수집. 해가 지나면 더 바뀌지 않으며, 지난해 대회의 원본이므로 지우지 않습니다. 대회나 상세 정보가 저장된 것보다 절반 넘게 줄어든 수집으로는 덮어쓰지 않습니다
 - `<YYYYMMDDHHMMSS>-marathon-schedule.json` — 실행할 때마다 남는 기록
 
 ## 자동 갱신

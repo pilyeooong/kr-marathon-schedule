@@ -186,7 +186,42 @@ def fetch_detail_data(event_id, headers):
         return {}
 
 
-def save_json(data):
+def load_last_year(data):
+    """지난해 마지막 수집(연도별 파일)을 읽는다. 지난해 목록은 다시 수집하지 않는다.
+
+    올해로 옮겨진 대회처럼 data에 같은 번호가 있으면 data 쪽을 쓴다.
+    """
+    last_year = int(TARGET_YEARS[0]) - 1
+    path = os.path.join("marathon_data", f"{last_year}_latest-marathon-schedule.json")
+    try:
+        with open(path, encoding="utf-8") as file:
+            events = json.load(file)
+    except (OSError, ValueError) as e:
+        warn(f"지난해 자료를 읽지 못해 올해 자료만 저장함: {e}")
+        return []
+    ids = {e.get("event_id") for e in data if e.get("event_id")}
+    return [e for e in events if e.get("event_id") not in ids]
+
+
+def lost_most(path, events):
+    """이번 수집이 저장된 연도별 파일보다 대회나 상세 정보가 절반 넘게 줄었으면 True.
+
+    목록이나 상세 페이지를 거의 못 읽은 날의 결과가 지난해 자료로 굳는 일을 막는다.
+    """
+    try:
+        with open(path, encoding="utf-8") as file:
+            saved = json.load(file)
+    except (OSError, ValueError):
+        return False
+    return any(
+        sum(map(has, events)) * 2 < sum(map(has, saved))
+        for has in (lambda e: True, lambda e: bool(e.get("region")))
+    )
+
+
+def save_json(data, last_year_data):
+    """전체 파일에는 지난해 대회까지, 연도별 파일에는 이번에 수집한 대회만 쓴다."""
+    everything = last_year_data + data
     timestamp = datetime.now().strftime("%Y%m%d%H%M%S")
     filename = f"{timestamp}-marathon-schedule.json"
 
@@ -197,21 +232,27 @@ def save_json(data):
     latest_filepath = os.path.join(save_folder, "latest-marathon-schedule.json")
 
     with open(filepath, "w", encoding="utf-8") as file:
-        json.dump(data, file, ensure_ascii=False, indent=4)
+        json.dump(everything, file, ensure_ascii=False, indent=4)
 
     with open(latest_filepath, "w", encoding="utf-8") as latest_file:
-        json.dump(data, latest_file, ensure_ascii=False, indent=4)
+        json.dump(everything, latest_file, ensure_ascii=False, indent=4)
 
     # 연도별 latest 파일 저장
     year_groups = {}
     for event in data:
         year = event.get("year")
+        # 지난해 파일은 전체 파일의 원본이라 몇 건으로 덮어쓰지 않는다
+        if year not in TARGET_YEARS:
+            continue
         if year not in year_groups:
             year_groups[year] = []
         year_groups[year].append(event)
 
     for year, year_data in year_groups.items():
         year_filepath = os.path.join(save_folder, f"{year}_latest-marathon-schedule.json")
+        if lost_most(year_filepath, year_data):
+            warn(f"{year}년 수집이 저장된 자료보다 절반 넘게 줄어 연도별 파일은 그대로 둠")
+            continue
         with open(year_filepath, "w", encoding="utf-8") as f:
             json.dump(year_data, f, ensure_ascii=False, indent=4)
 
@@ -268,8 +309,9 @@ def main():
 
     if all_marathon_data:
         all_marathon_data.sort(key=lambda x: (x["year"], x["month"], x["day"]))
-        save_json(all_marathon_data)
-        print(f"총 {len(all_marathon_data)}개 대회 저장 완료")
+        last_year_data = load_last_year(all_marathon_data)
+        save_json(all_marathon_data, last_year_data)
+        print(f"총 {len(all_marathon_data)}개 대회와 지난해 대회 {len(last_year_data)}개 저장 완료")
 
 if __name__ == "__main__":
     main()
